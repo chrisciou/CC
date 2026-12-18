@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遠見天下文化事業群 企業主管 AI 領導力培訓原型</title>
+<meta name="claude:search" content="遠見天下文化事業群可互動的企業主管 AI 領導力培訓平台示意原型，含我的培訓計畫、單元學習、AI 教練情境演練評分與企業成果報告四個分頁。深藍白色系的線上學習平台介面，類似企業 LMS。所有企業、人名與數字皆為假資料。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f3f5f7;overflow-x:clip}
+a{color:#1f5f8b}a:hover{color:#16476a}
+button{font-family:inherit}
+button:focus-visible{outline:2px solid #1f5f8b;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<script>window.addEventListener('error',function(e){var b=document.createElement('div');b.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#b4372f;color:#fff;font:14px sans-serif;padding:10px';b.textContent='頁面程式錯誤，請截圖給 Chris：'+(e.message||'')+' @'+(e.lineno||'');document.body.appendChild(b)});</script>
+<div id="app"><div style="font-family: 'Noto Sans TC', system-ui, sans-serif; color: #1b2430; background: #f3f5f7; min-height: 100vh; font-size: 15px; line-height: 1.6">
+
+  <div style="background: #13324a; color: #ffffff">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+      <div style="display: flex; flex-direction: column">
+        <span style="font-size: 12px; color: #b9cfe0">遠見天下文化事業群</span>
+        <span style="font-size: 19px; font-weight: 700">企業主管培訓平台</span>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 360px">
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: #ffffff; color: #13324a">我的培訓</button>
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: transparent; color: #ffffff">單元學習</button>
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: transparent; color: #ffffff">AI 教練演練</button>
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: transparent; color: #ffffff">企業成果報告</button>
+        
+      </div>
+      <div style="font-size: 13px; color: #d5e3ee">林副總（虛構）· 營運副總經理</div>
+    </div>
+  </div>
+  <div style="background: #fff4d6; color: #5a4300; font-size: 13px; text-align: center; padding: 6px 16px">示意原型：企業、人名、講師、課程、書目、案例與數字全為假資料，不含任何客戶資料。</div>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 56px">
+
+    
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <div style="background: #13324a; color: #ffffff; border-radius: 14px; padding: 26px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+          <div style="flex: 999 1 460px; min-width: 0">
+            <div style="font-size: 13px; color: #b9cfe0">曜辰科技（虛構）企業專屬課程 · 第 1 梯 · 18 位主管</div>
+            <h1 style="margin: 4px 0 6px; font-size: 32px; line-height: 1.2">主管 AI 領導力培訓</h1>
+            <div style="font-size: 14px; color: #d5e3ee">8 週 · 6 個單元 · 線上學習＋1 場學院實體工作坊 · 結訓交出部門 AI 導入計畫</div>
+            <div style="margin-top: 16px; display: flex; align-items: center; gap: 12px">
+              <div style="flex: 1; height: 10px; background: #2f5470; border-radius: 5px"><div style="width: 33%; height: 10px; background: #7cc4b8; border-radius: 5px"></div></div>
+              <span style="font-size: 14px; white-space: nowrap">第 3 週 · 完成 2 / 6 單元</span>
+            </div>
+          </div>
+          <div style="flex: 1 1 280px; background: #ffffff; color: #1b2430; border-radius: 12px; padding: 18px">
+            <div style="font-size: 13px; color: #b4372f; font-weight: 700">本週任務 · 週五 23:59 截止</div>
+            <div style="font-size: 17px; font-weight: 700; margin: 4px 0">單元 3：訂出部門的 AI 使用規範</div>
+            <div style="font-size: 13px; color: #5d6876">還剩：情境演練、小測驗、作業</div>
+            <button style="margin-top: 12px; width: 100%; min-height: 46px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 16px; font-weight: 700; cursor: pointer">繼續上課</button>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h2 style="margin: 0 0 2px; font-size: 18px">入學診斷：你的起點</h2>
+            <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">開課前 20 分鐘測評，AI 依結果調整你的課程</p>
+            
+              <div style="display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 3.2em; gap: 10px; align-items: center; padding: 4px 0">
+                <span style="font-size: 14px">AI 基本觀念</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 14px"><div style="height: 14px; border-radius: 4px; width: 72%; background: #7aa0bd"></div></div>
+                <span style="font-size: 14px; text-align: right">3.6</span>
+              </div>
+            
+              <div style="display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 3.2em; gap: 10px; align-items: center; padding: 4px 0">
+                <span style="font-size: 14px">治理與風險</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 14px"><div style="height: 14px; border-radius: 4px; width: 42.00000000000001%; background: #b4372f"></div></div>
+                <span style="font-size: 14px; text-align: right">2.1</span>
+              </div>
+            
+              <div style="display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 3.2em; gap: 10px; align-items: center; padding: 4px 0">
+                <span style="font-size: 14px">流程導入</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 14px"><div style="height: 14px; border-radius: 4px; width: 54%; background: #1f5f8b"></div></div>
+                <span style="font-size: 14px; text-align: right">2.7</span>
+              </div>
+            
+              <div style="display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 3.2em; gap: 10px; align-items: center; padding: 4px 0">
+                <span style="font-size: 14px">帶團隊轉型</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 14px"><div style="height: 14px; border-radius: 4px; width: 60%; background: #1f5f8b"></div></div>
+                <span style="font-size: 14px; text-align: right">3.0</span>
+              </div>
+            
+            <div style="margin-top: 12px; background: #e3eef6; border-radius: 8px; padding: 10px 12px; font-size: 14px"><b>AI 為你調整：</b>加強「治理與風險」（多 1 次演練），「AI 基本觀念」改為選修。</div>
+          </div>
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h2 style="margin: 0 0 2px; font-size: 18px">同梯學習小組</h2>
+            <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">第 2 組 · 跨部門 4 人 · 每兩週線上討論 30 分鐘</p>
+            
+              <div style="display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px dashed #d9dfe6">
+                <span style="width: 34px; height: 34px; border-radius: 50%; background: #e3eef6; color: #13324a; display: flex; align-items: center; justify-content: center; font-weight: 700; flex: none">林</span>
+                <span style="flex: 1">林副總（營運）</span>
+                <span style="font-size: 13px; color: #5d6876">單元 3 進行中</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px dashed #d9dfe6">
+                <span style="width: 34px; height: 34px; border-radius: 50%; background: #e3eef6; color: #13324a; display: flex; align-items: center; justify-content: center; font-weight: 700; flex: none">陳</span>
+                <span style="flex: 1">陳協理（研發）</span>
+                <span style="font-size: 13px; color: #5d6876">單元 3 已完成</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px dashed #d9dfe6">
+                <span style="width: 34px; height: 34px; border-radius: 50%; background: #e3eef6; color: #13324a; display: flex; align-items: center; justify-content: center; font-weight: 700; flex: none">王</span>
+                <span style="flex: 1">王經理（財務）</span>
+                <span style="font-size: 13px; color: #5d6876">單元 3 進行中</span>
+              </div>
+            
+              <div style="display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px dashed #d9dfe6">
+                <span style="width: 34px; height: 34px; border-radius: 50%; background: #e3eef6; color: #13324a; display: flex; align-items: center; justify-content: center; font-weight: 700; flex: none">張</span>
+                <span style="flex: 1">張處長（業務）</span>
+                <span style="font-size: 13px; color: #5d6876">單元 2 補課中</span>
+              </div>
+            
+            <div style="margin-top: 10px; font-size: 14px"><b>下次小組討論：</b>2/19（五）12:30 · 題目由 AI 依小組作業產生</div>
+          </div>
+        </div>
+
+        <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+          <h2 style="margin: 0 0 12px; font-size: 18px">課程地圖</h2>
+          
+            <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; border-top: 1px solid #e6eaef">
+              <span style="flex: none; width: 76px; font-size: 13px; font-weight: 700; padding: 3px 0; text-align: center; border-radius: 6px; background: #e1f1ef; color: #0b4a4f">已完成</span>
+              <div style="flex: 1 1 300px; min-width: 0">
+                <div style="font-weight: 700">單元 1：主管的 AI 第一課</div>
+                <div style="font-size: 13px; color: #5d6876">影片 · 教材 · 小測驗</div>
+              </div>
+              <span style="font-size: 13px; color: #5d6876">第 1 週</span>
+            </div>
+          
+            <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; border-top: 1px solid #e6eaef">
+              <span style="flex: none; width: 76px; font-size: 13px; font-weight: 700; padding: 3px 0; text-align: center; border-radius: 6px; background: #e1f1ef; color: #0b4a4f">已完成</span>
+              <div style="flex: 1 1 300px; min-width: 0">
+                <div style="font-weight: 700">單元 2：找出團隊最值得用 AI 的流程</div>
+                <div style="font-size: 13px; color: #5d6876">影片 · 教材 · 演練 · 作業「流程盤點表」</div>
+              </div>
+              <span style="font-size: 13px; color: #5d6876">第 2 週</span>
+            </div>
+          
+            <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; border-top: 1px solid #e6eaef">
+              <span style="flex: none; width: 76px; font-size: 13px; font-weight: 700; padding: 3px 0; text-align: center; border-radius: 6px; background: #1f5f8b; color: #ffffff">進行中</span>
+              <div style="flex: 1 1 300px; min-width: 0">
+                <div style="font-weight: 700">單元 3：訂出部門的 AI 使用規範</div>
+                <div style="font-size: 13px; color: #5d6876">影片 · 教材 · 演練 · 小測驗 · 作業「AI 使用規範草稿」</div>
+              </div>
+              <span style="font-size: 13px; color: #5d6876">第 3 週</span>
+            </div>
+          
+            <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; border-top: 1px solid #e6eaef">
+              <span style="flex: none; width: 76px; font-size: 13px; font-weight: 700; padding: 3px 0; text-align: center; border-radius: 6px; background: #eef2f5; color: #5d6876">未開始</span>
+              <div style="flex: 1 1 300px; min-width: 0">
+                <div style="font-weight: 700">單元 4：學院實體工作坊｜AI 時代的決策與治理</div>
+                <div style="font-size: 13px; color: #5d6876">實體半日 · 小組演練 · 講師點評</div>
+              </div>
+              <span style="font-size: 13px; color: #5d6876">第 4 週 · 2/24（示意）</span>
+            </div>
+          
+            <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; border-top: 1px solid #e6eaef">
+              <span style="flex: none; width: 76px; font-size: 13px; font-weight: 700; padding: 3px 0; text-align: center; border-radius: 6px; background: #eef2f5; color: #5d6876">未開始</span>
+              <div style="flex: 1 1 300px; min-width: 0">
+                <div style="font-weight: 700">單元 5：帶團隊走過變革</div>
+                <div style="font-size: 13px; color: #5d6876">影片 · 教材 · 演練「回應部屬的擔心」 · 作業</div>
+              </div>
+              <span style="font-size: 13px; color: #5d6876">第 5–6 週</span>
+            </div>
+          
+            <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; border-top: 1px solid #e6eaef">
+              <span style="flex: none; width: 76px; font-size: 13px; font-weight: 700; padding: 3px 0; text-align: center; border-radius: 6px; background: #eef2f5; color: #5d6876">未開始</span>
+              <div style="flex: 1 1 300px; min-width: 0">
+                <div style="font-weight: 700">單元 6：結訓專題｜部門 AI 導入計畫</div>
+                <div style="font-size: 13px; color: #5d6876">小組報告 · 講師與高階主管評審 · 結訓證書</div>
+              </div>
+              <span style="font-size: 13px; color: #5d6876">第 7–8 週</span>
+            </div>
+          
+        </div>
+      </div>
+    
+
+    
+
+    
+
+    
+
+  </div>
+</div></div>
+<template id="tpl">
+<div style="font-family: 'Noto Sans TC', system-ui, sans-serif; color: #1b2430; background: #f3f5f7; min-height: 100vh; font-size: 15px; line-height: 1.6">
+
+  <div style="background: #13324a; color: #ffffff">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+      <div style="display: flex; flex-direction: column">
+        <span style="font-size: 12px; color: #b9cfe0">遠見天下文化事業群</span>
+        <span style="font-size: 19px; font-weight: 700">企業主管培訓平台</span>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 360px">
+        <sc-for list="{{tabs}}" as="tab" hint-placeholder-count="4">
+          <button onClick="{{tab.pick}}" style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: {{tab.bg}}; color: {{tab.fg}}">{{tab.label}}</button>
+        </sc-for>
+      </div>
+      <div style="font-size: 13px; color: #d5e3ee">{{who}}</div>
+    </div>
+  </div>
+  <div style="background: #fff4d6; color: #5a4300; font-size: 13px; text-align: center; padding: 6px 16px">示意原型：企業、人名、講師、課程、書目、案例與數字全為假資料，不含任何客戶資料。</div>
+
+  <div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 56px">
+
+    <sc-if value="{{isHome}}" hint-placeholder-val="{{ true }}">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <div style="background: #13324a; color: #ffffff; border-radius: 14px; padding: 26px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+          <div style="flex: 999 1 460px; min-width: 0">
+            <div style="font-size: 13px; color: #b9cfe0">曜辰科技（虛構）企業專屬課程 · 第 1 梯 · 18 位主管</div>
+            <h1 style="margin: 4px 0 6px; font-size: 32px; line-height: 1.2">主管 AI 領導力培訓</h1>
+            <div style="font-size: 14px; color: #d5e3ee">8 週 · 6 個單元 · 線上學習＋1 場學院實體工作坊 · 結訓交出部門 AI 導入計畫</div>
+            <div style="margin-top: 16px; display: flex; align-items: center; gap: 12px">
+              <div style="flex: 1; height: 10px; background: #2f5470; border-radius: 5px"><div style="width: 33%; height: 10px; background: #7cc4b8; border-radius: 5px"></div></div>
+              <span style="font-size: 14px; white-space: nowrap">第 3 週 · 完成 2 / 6 單元</span>
+            </div>
+          </div>
+          <div style="flex: 1 1 280px; background: #ffffff; color: #1b2430; border-radius: 12px; padding: 18px">
+            <div style="font-size: 13px; color: #b4372f; font-weight: 700">本週任務 · 週五 23:59 截止</div>
+            <div style="font-size: 17px; font-weight: 700; margin: 4px 0">單元 3：訂出部門的 AI 使用規範</div>
+            <div style="font-size: 13px; color: #5d6876">還剩：情境演練、小測驗、作業</div>
+            <button onClick="{{goUnit}}" style="margin-top: 12px; width: 100%; min-height: 46px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 16px; font-weight: 700; cursor: pointer">繼續上課</button>
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h2 style="margin: 0 0 2px; font-size: 18px">入學診斷：你的起點</h2>
+            <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">開課前 20 分鐘測評，AI 依結果調整你的課程</p>
+            <sc-for list="{{diag}}" as="d" hint-placeholder-count="4">
+              <div style="display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 3.2em; gap: 10px; align-items: center; padding: 4px 0">
+                <span style="font-size: 14px">{{d.n}}</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 14px"><div style="height: 14px; border-radius: 4px; width: {{d.w}}; background: {{d.c}}"></div></div>
+                <span style="font-size: 14px; text-align: right">{{d.v}}</span>
+              </div>
+            </sc-for>
+            <div style="margin-top: 12px; background: #e3eef6; border-radius: 8px; padding: 10px 12px; font-size: 14px"><b>AI 為你調整：</b>加強「治理與風險」（多 1 次演練），「AI 基本觀念」改為選修。</div>
+          </div>
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h2 style="margin: 0 0 2px; font-size: 18px">同梯學習小組</h2>
+            <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">第 2 組 · 跨部門 4 人 · 每兩週線上討論 30 分鐘</p>
+            <sc-for list="{{group}}" as="g" hint-placeholder-count="4">
+              <div style="display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px dashed #d9dfe6">
+                <span style="width: 34px; height: 34px; border-radius: 50%; background: #e3eef6; color: #13324a; display: flex; align-items: center; justify-content: center; font-weight: 700; flex: none">{{g.i}}</span>
+                <span style="flex: 1">{{g.n}}</span>
+                <span style="font-size: 13px; color: #5d6876">{{g.p}}</span>
+              </div>
+            </sc-for>
+            <div style="margin-top: 10px; font-size: 14px"><b>下次小組討論：</b>2/19（五）12:30 · 題目由 AI 依小組作業產生</div>
+          </div>
+        </div>
+
+        <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+          <h2 style="margin: 0 0 12px; font-size: 18px">課程地圖</h2>
+          <sc-for list="{{units}}" as="u" hint-placeholder-count="6">
+            <div style="display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 12px 0; border-top: 1px solid #e6eaef">
+              <span style="flex: none; width: 76px; font-size: 13px; font-weight: 700; padding: 3px 0; text-align: center; border-radius: 6px; background: {{u.sBg}}; color: {{u.sFg}}">{{u.s}}</span>
+              <div style="flex: 1 1 300px; min-width: 0">
+                <div style="font-weight: 700">{{u.n}}</div>
+                <div style="font-size: 13px; color: #5d6876">{{u.d}}</div>
+              </div>
+              <span style="font-size: 13px; color: #5d6876">{{u.w}}</span>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isUnit}}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-direction: column; gap: 16px">
+        <div>
+          <div style="font-size: 13px; color: #5d6876">單元 3 / 6 · 第 3 週 · 預計 90 分鐘</div>
+          <h1 style="margin: 2px 0 0; font-size: 28px; line-height: 1.25">訂出部門的 AI 使用規範</h1>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+          <div style="flex: 1 1 250px; background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 10px">
+            <sc-for list="{{steps}}" as="st" hint-placeholder-count="5">
+              <button onClick="{{st.pick}}" style="width: 100%; min-height: 52px; display: flex; align-items: center; gap: 10px; text-align: left; border: 0; border-radius: 8px; padding: 8px 10px; cursor: pointer; font-size: 15px; background: {{st.bg}}; color: #1b2430">
+                <span style="flex: none; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; background: {{st.dotBg}}; color: {{st.dotFg}}">{{st.mark}}</span>
+                <span style="flex: 1"><b>{{st.n}}</b><span style="display: block; font-size: 12px; color: #5d6876">{{st.t}}</span></span>
+              </button>
+            </sc-for>
+          </div>
+          <div style="flex: 999 1 560px; min-width: 0; background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 22px">
+
+            <sc-if value="{{s0}}" hint-placeholder-val="{{ true }}">
+              <h2 style="margin: 0 0 12px; font-size: 20px">講師精華：為什麼 AI 規範要從資料分級開始</h2>
+              <div style="aspect-ratio: 16 / 9; background: #13324a; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #ffffff; gap: 10px">
+                <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#ffffff" stroke-width="3"></circle><path d="M26 20 L46 32 L26 44 Z" fill="#ffffff"></path></svg>
+                <span style="font-size: 14px; color: #d5e3ee">學院講師（示意）· 12 分鐘 · 剪自學院實體講堂</span>
+              </div>
+              <p style="margin: 12px 0 0; font-size: 14px; color: #5d6876">影片附逐字稿與 3 個重點時間碼；看完自動進入下一步。</p>
+            </sc-if>
+
+            <sc-if value="{{s1}}" hint-placeholder-val="{{ false }}">
+              <h2 style="margin: 0 0 4px; font-size: 20px">本週教材（AI 依你的產業與職務整理）</h2>
+              <p style="margin: 0 0 14px; font-size: 13px; color: #5d6876">內容摘錄自授權的書與案例，每段標註出處；約 15 分鐘讀完</p>
+              <sc-for list="{{reading}}" as="r" hint-placeholder-count="3">
+                <div style="padding: 12px 0; border-top: 1px dashed #d9dfe6">
+                  <div style="font-weight: 700; font-size: 16px">{{r.h}}</div>
+                  <div style="margin: 4px 0">{{r.t}}</div>
+                  <span style="font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: {{r.tagBg}}; color: {{r.tagFg}}">出處：{{r.src}}</span>
+                </div>
+              </sc-for>
+            </sc-if>
+
+            <sc-if value="{{s2}}" hint-placeholder-val="{{ false }}">
+              <h2 style="margin: 0 0 8px; font-size: 20px">情境演練：向董事會說明 AI 風險</h2>
+              <p style="margin: 0 0 14px">AI 教練扮演一位重視風險的董事，連問你 3 個問題。演練結束後依評分表給分，並和你上次的表現比較。</p>
+              <button onClick="{{goCoach}}" style="min-height: 46px; padding: 0 22px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 16px; font-weight: 700; cursor: pointer">開始演練</button>
+            </sc-if>
+
+            <sc-if value="{{s3}}" hint-placeholder-val="{{ false }}">
+              <h2 style="margin: 0 0 12px; font-size: 20px">小測驗（2 題）</h2>
+              <sc-for list="{{quiz}}" as="qz" hint-placeholder-count="2">
+                <div style="padding: 12px 0; border-top: 1px dashed #d9dfe6">
+                  <div style="font-weight: 700; margin-bottom: 8px">{{qz.q}}</div>
+                  <div style="display: grid; gap: 6px">
+                    <sc-for list="{{qz.opts}}" as="o" hint-placeholder-count="3">
+                      <button onClick="{{o.pick}}" style="min-height: 44px; text-align: left; padding: 8px 12px; border-radius: 8px; font-size: 15px; cursor: pointer; border: 1px solid {{o.bd}}; background: {{o.bg}}; color: #1b2430">{{o.t}}</button>
+                    </sc-for>
+                  </div>
+                  <sc-if value="{{qz.answered}}" hint-placeholder-val="{{ false }}"><div style="margin-top: 8px; font-size: 14px; background: #f3f5f7; border-radius: 8px; padding: 8px 12px">{{qz.fb}}</div></sc-if>
+                </div>
+              </sc-for>
+            </sc-if>
+
+            <sc-if value="{{s4}}" hint-placeholder-val="{{ false }}">
+              <h2 style="margin: 0 0 4px; font-size: 20px">作業：部門 AI 使用規範草稿</h2>
+              <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">用範本填寫，AI 先幫你檢查，再交給講師批改；結訓時併入部門 AI 導入計畫</p>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px">
+                <sc-for list="{{hw}}" as="h" hint-placeholder-count="4">
+                  <div style="border: 1px solid #d9dfe6; border-radius: 8px; padding: 10px 12px">
+                    <div style="font-weight: 700; font-size: 14px">{{h.n}}</div>
+                    <div style="font-size: 13px; color: #5d6876">{{h.t}}</div>
+                  </div>
+                </sc-for>
+              </div>
+              <div style="margin-top: 14px; background: #e1f1ef; border-radius: 8px; padding: 12px 14px; font-size: 14px">
+                <b>AI 預先檢查：</b>「紅線」寫得很清楚；「負責人」只寫部門名稱，建議寫到職稱；可參考教材第 2 段的審核流程補上「新用法怎麼申請」。
+              </div>
+              <button onClick="{{submit}}" style="margin-top: 14px; min-height: 46px; padding: 0 22px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 16px; font-weight: 700; cursor: pointer">{{submitLabel}}</button>
+            </sc-if>
+
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isCoach}}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+        <div style="flex: 999 1 560px; min-width: 0; background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; display: flex; flex-direction: column">
+          <div style="padding: 16px 20px; border-bottom: 1px solid #d9dfe6">
+            <div style="font-size: 13px; color: #5d6876">單元 3 · 情境演練 · 第 2 次</div>
+            <div style="font-size: 19px; font-weight: 700">向董事會說明 AI 風險（AI 教練扮演董事）</div>
+          </div>
+          <div style="padding: 20px; display: flex; flex-direction: column; gap: 12px; min-height: 320px">
+            <sc-for list="{{chat}}" as="m" hint-placeholder-count="3">
+              <div style="display: flex; justify-content: {{m.align}}">
+                <div style="max-width: 82%; padding: 10px 14px; border-radius: 12px; white-space: pre-line; background: {{m.bg}}; color: {{m.fg}}"><div style="font-size: 12px; opacity: .8; margin-bottom: 2px">{{m.who}}</div>{{m.text}}
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <div style="padding: 14px 20px; border-top: 1px solid #d9dfe6; display: flex; flex-direction: column; gap: 8px">
+            <span style="font-size: 13px; color: #5d6876">{{replyHint}}</span>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <sc-for list="{{answers}}" as="a" hint-placeholder-count="2">
+                <button onClick="{{a.pick}}" style="min-height: 44px; padding: 8px 14px; border: 1px solid #1f5f8b; border-radius: 8px; background: #e3eef6; color: #13324a; font-size: 14px; cursor: pointer; text-align: left">{{a.t}}</button>
+              </sc-for>
+            </div>
+            <button onClick="{{resetChat}}" style="align-self: flex-start; min-height: 40px; padding: 4px 14px; border: 1px solid #b8c3cf; border-radius: 8px; background: #ffffff; color: #5d6876; font-size: 14px; cursor: pointer">重新演練</button>
+          </div>
+        </div>
+        <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px">
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 18px">
+            <div style="font-size: 16px; font-weight: 700">評分表</div>
+            <div style="font-size: 13px; color: #5d6876; margin-bottom: 8px">{{scoreNote}}</div>
+            <sc-for list="{{rubric}}" as="rb" hint-placeholder-count="3">
+              <div style="padding: 8px 0; border-top: 1px dashed #d9dfe6">
+                <div style="display: flex; justify-content: space-between; font-size: 14px"><span>{{rb.n}}</span><span><span style="color: #5d6876">上次 {{rb.last}}</span> · <b>{{rb.now}}</b></span></div>
+                <div style="height: 8px; background: #eef2f5; border-radius: 4px; margin-top: 4px"><div style="height: 8px; border-radius: 4px; background: #1f5f8b; width: {{rb.w}}"></div></div>
+              </div>
+            </sc-for>
+            <sc-if value="{{done}}" hint-placeholder-val="{{ false }}"><div style="margin-top: 10px; font-size: 14px; background: #e1f1ef; border-radius: 8px; padding: 8px 12px">{{advice}}</div></sc-if>
+          </div>
+          <div style="background: #13324a; color: #ffffff; border-radius: 12px; padding: 18px; font-size: 14px">
+            <div style="font-weight: 700; font-size: 15px; margin-bottom: 4px">AI 教練怎麼運作</div>
+            只根據課程教材（學院講堂、天下文化書、HBR 案例）回答與出題；對話內容不提供給公司，公司只看分數彙總。卡關時可預約學院真人教練（示意）。
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isDash}}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <div>
+          <p style="margin: 0; font-size: 14px; color: #5d6876">企業 HR 與高階主管看的成果報告 · 曜辰科技（虛構）第 1 梯 · 第 3 週</p>
+          <h1 style="margin: 4px 0 0; font-size: 30px; line-height: 1.25">進度超前，「治理與風險」是全梯最弱的一環</h1>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+          <sc-for list="{{kpis}}" as="k" hint-placeholder-count="4">
+            <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 16px">
+              <div style="font-size: 13px; color: #5d6876">{{k.l}}</div>
+              <div style="font-size: 32px; font-weight: 700; line-height: 1.2">{{k.v}}</div>
+              <div style="font-size: 13px; color: #1f5f8b">{{k.d}}</div>
+            </div>
+          </sc-for>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 12px; font-size: 17px">各單元完成率</h3>
+            <sc-for list="{{unitDone}}" as="ud" hint-placeholder-count="6">
+              <div style="display: grid; grid-template-columns: 9em minmax(0, 1fr) 3em; gap: 10px; align-items: center; padding: 4px 0">
+                <span style="font-size: 14px">{{ud.n}}</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 16px"><div style="height: 16px; border-radius: 4px; background: #1f5f8b; width: {{ud.w}}"></div></div>
+                <span style="font-size: 14px; text-align: right">{{ud.w}}</span>
+              </div>
+            </sc-for>
+          </div>
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 12px; font-size: 17px">能力前後測（5 分制，全梯平均）</h3>
+            <sc-for list="{{maturity}}" as="mt" hint-placeholder-count="4">
+              <div style="padding: 6px 0; border-top: 1px dashed #d9dfe6">
+                <div style="display: flex; justify-content: space-between; font-size: 14px"><span>{{mt.n}}</span><span><span style="color: #5d6876">{{mt.a}}</span> → <b>{{mt.b}}</b></span></div>
+                <div style="position: relative; height: 10px; background: #eef2f5; border-radius: 5px; margin-top: 4px">
+                  <div style="position: absolute; left: 0; top: 0; height: 10px; border-radius: 5px; background: #1f5f8b; width: {{mt.wb}}"></div>
+                  <div style="position: absolute; left: 0; top: 0; height: 10px; border-radius: 5px; background: #9fb6c8; width: {{mt.wa}}"></div>
+                </div>
+              </div>
+            </sc-for>
+            <p style="margin: 10px 0 0; font-size: 12px; color: #5d6876">淺色＝入學診斷，深色＝第 3 週演練評分</p>
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 4px; font-size: 17px">作業成果</h3>
+            <p style="margin: 0 0 10px; font-size: 13px; color: #5d6876">單元 2 作業已全數批改；單元 3 收件中</p>
+            <sc-for list="{{works}}" as="wk" hint-placeholder-count="3">
+              <div style="padding: 8px 0; border-top: 1px dashed #d9dfe6"><b>{{wk.t}}</b><div style="font-size: 13px; color: #5d6876">{{wk.d}}</div></div>
+            </sc-for>
+          </div>
+          <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 12px; font-size: 17px">建議的下一步</h3>
+            <sc-for list="{{recs}}" as="rc" hint-placeholder-count="3">
+              <div style="padding: 10px 0; border-top: 1px dashed #d9dfe6"><b>{{rc.t}}</b><div style="font-size: 13px; color: #5d6876">{{rc.d}}</div></div>
+            </sc-for>
+            <button onClick="{{book}}" style="margin-top: 12px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 15px; cursor: pointer">{{bookLabel}}</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+  </div>
+</div>
+
+</template>
+<script>
+{
+let comp;
+const app=document.getElementById('app');
+const tpl=document.getElementById('tpl').content;
+class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(o){Object.assign(this.state,o);draw()}}
+window.DCLogic=DCLogic;
+const look=(p,sc)=>{p=p.trim();if(p==='true')return true;if(p==='false')return false;let v=sc;for(const k of p.split('.')){if(v==null)return undefined;v=v[k]}return v};
+const whole=t=>{const m=/^\s*\{\{([^}]+)\}\}\s*$/.exec(t||'');return m&&m[1]};
+const interp=(t,sc)=>t.replace(/\{\{([^}]+)\}\}/g,(_,p)=>{const v=look(p,sc);return v==null?'':String(v)});
+function render(n,sc,out){
+  if(n.nodeType===3){out.push(document.createTextNode(interp(n.data,sc)));return}
+  if(n.nodeType!==1)return;
+  const tag=n.localName;
+  if(tag==='sc-for'){const list=look(whole(n.getAttribute('list')),sc)||[];const as=n.getAttribute('as');list.forEach((it,i)=>{const s2=Object.assign({},sc,{[as]:it,$index:i});n.childNodes.forEach(c=>render(c,s2,out))});return}
+  if(tag==='sc-if'){if(look(whole(n.getAttribute('value')),sc))n.childNodes.forEach(c=>render(c,sc,out));return}
+  const el=n.namespaceURI==='http://www.w3.org/1999/xhtml'?document.createElement(tag):document.createElementNS(n.namespaceURI,n.tagName);
+  for(const a of n.attributes){
+    if(a.name.startsWith('hint-'))continue;
+    const w=whole(a.value);
+    if(/^on/i.test(a.name)&&w){const f=look(w,sc);if(typeof f==='function')el.addEventListener(a.name.slice(2).toLowerCase(),f);continue}
+    el.setAttribute(a.name,interp(a.value,sc));
+  }
+  const kids=[];n.childNodes.forEach(c=>render(c,sc,kids));kids.forEach(k=>el.appendChild(k));out.push(el);
+}
+function draw(){const sc=comp.renderVals();const out=[];tpl.childNodes.forEach(c=>render(c,sc,out));app.textContent='';out.forEach(o=>app.appendChild(o))}
+
+const SRC = { '書': ['#fde9d9', '#7a3410'], 'HBR': ['#e1f1ef', '#0b4a4f'], '講堂': ['#e3eef6', '#13324a'] };
+const STEPS = [['講師精華影片', '12 分鐘'], ['本週教材', '15 分鐘 · 書與案例摘錄'], ['情境演練', 'AI 教練 · 約 20 分鐘'], ['小測驗', '2 題'], ['作業', '部門 AI 使用規範草稿']];
+const QUIZ = [
+  { q: '訂 AI 使用規範時，第一步最該做什麼？', opts: ['先選定要買哪一套 AI 工具', '先把資料分級：哪些能進 AI、哪些不能', '先禁止所有人使用外部 AI'], ans: 1, fb: '資料分級是規範的地基，工具選擇和使用範圍都依分級決定。（教材第 1 段）' },
+  { q: '同仁反彈「規定太多」時，案例公司怎麼做？', opts: ['改成「鼓勵用法清單＋少數紅線」', '加重違規處罰', '延後導入一年'], ans: 0, fb: '先公布可以做的事，再列 3 條紅線，接受度明顯較高。（HBR 案例）' }
+];
+const TURNS = [
+  { q: '董事：「如果員工把客戶資料丟進外部 AI，公司要負什麼責任？你們怎麼知道有沒有發生？」',
+    a: [{ t: '我們已把資料分三級，客戶資料屬最高級，只能用公司內部的 AI；系統會留紀錄，每月由資安抽查。', s: [1, 1, 0] },
+        { t: '我們會要求同仁簽切結書，請大家自律。', s: [0, 0, 0] }] },
+  { q: '董事：「導入 AI 的效益在哪？不要只講趨勢。」',
+    a: [{ t: '第一階段先做客服回覆和會議紀錄，目標是三個月內每位客服每天省 40 分鐘，我們會每月回報實際數字。', s: [1, 0, 1] },
+        { t: '同業都在做，我們不做會落後。', s: [0, 0, 0] }] },
+  { q: '董事：「出錯了誰負責？」',
+    a: [{ t: '每個部門指定一位 AI 負責人（副理級以上），新用法要經他審核；對外內容一律由人最後確認。', s: [1, 1, 1] },
+        { t: '原則上由使用的同仁負責。', s: [0, 1, 0] }] }
+];
+const RUB = [['結構清楚', 3.0], ['回應風險', 2.5], ['說服力', 3.0]];
+
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { tab: 'home', step: 1, done: [true, true, false, false, false], picks: [null, null], turn: 0, got: [0, 0, 0], log: [], submitted: false, booked: false };
+  }
+  renderVals() {
+    const s = this.state;
+    const tabs = [['home', '我的培訓'], ['unit', '單元學習'], ['coach', 'AI 教練演練'], ['dash', '企業成果報告']].map(([k, label]) => ({
+      label, pick: () => this.setState({ tab: k }),
+      bg: s.tab === k ? '#ffffff' : 'transparent', fg: s.tab === k ? '#13324a' : '#ffffff'
+    }));
+    const steps = STEPS.map(([n, t], i) => ({
+      n: (i + 1) + '. ' + n, t, mark: s.done[i] ? '✓' : String(i + 1),
+      bg: s.step === i ? '#e3eef6' : 'transparent',
+      dotBg: s.done[i] ? '#0b5d63' : '#eef2f5', dotFg: s.done[i] ? '#ffffff' : '#5d6876',
+      pick: () => this.setState({ step: i })
+    }));
+    const markDone = (i) => { const d = s.done.slice(); d[i] = true; return d; };
+    const quiz = QUIZ.map((q, qi) => {
+      const p = s.picks[qi];
+      return {
+        q: (qi + 1) + '. ' + q.q, answered: p !== null,
+        fb: p === null ? '' : (p === q.ans ? '答對了。' : '再想想。') + q.fb,
+        opts: q.opts.map((t, oi) => {
+          const show = p !== null && (oi === q.ans || oi === p);
+          return {
+            t, bd: show ? (oi === q.ans ? '#0b5d63' : '#b4372f') : '#d9dfe6',
+            bg: show ? (oi === q.ans ? '#e1f1ef' : '#f8e4e2') : '#ffffff',
+            pick: () => { const pk = s.picks.slice(); pk[qi] = oi; const d = pk.every((x) => x !== null) ? markDone(3) : s.done; this.setState({ picks: pk, done: d }); }
+          };
+        })
+      };
+    });
+    const finished = s.turn >= TURNS.length;
+    const chat = [{ me: false, text: '我是今天的董事。你有 5 分鐘說明公司導入生成式 AI 的計畫，我會問三個問題。' }];
+    s.log.forEach((l) => { chat.push({ me: false, text: TURNS[l.t].q }); chat.push({ me: true, text: l.a }); });
+    if (!finished) chat.push({ me: false, text: TURNS[s.turn].q });
+    if (finished) chat.push({ me: false, text: '（演練結束）董事：「好，資料分級和負責人說得清楚，效益數字我下次想看實際結果。」' });
+    const msgs = chat.map((m) => ({ text: m.text, who: m.me ? '我' : 'AI 教練（董事）', align: m.me ? 'flex-end' : 'flex-start', bg: m.me ? '#1f5f8b' : '#eef2f5', fg: m.me ? '#ffffff' : '#1b2430' }));
+    const answers = finished ? [] : TURNS[s.turn].a.map((a) => ({
+      t: a.t,
+      pick: () => {
+        const got = s.got.map((g, i) => g + a.s[i]);
+        const turn = s.turn + 1;
+        this.setState({ got, turn, log: s.log.concat([{ t: s.turn, a: a.t }]), done: turn >= TURNS.length ? markDone(2) : s.done });
+      }
+    }));
+    const rubric = RUB.map(([n, last], i) => {
+      const now = finished ? Math.min(5, 2.5 + s.got[i] * 0.8) : null;
+      return { n, last: last.toFixed(1), now: now === null ? '—' : now.toFixed(1), w: now === null ? '0%' : (now / 5 * 100) + '%' };
+    });
+    const weak = RUB.map((r, i) => [r[0], s.got[i]]).sort((a, b) => a[1] - b[1])[0][0];
+    const diag = [['AI 基本觀念', 3.6, '#7aa0bd'], ['治理與風險', 2.1, '#b4372f'], ['流程導入', 2.7, '#1f5f8b'], ['帶團隊轉型', 3.0, '#1f5f8b']]
+      .map(([n, v, c]) => ({ n, v: v.toFixed(1), c, w: (v / 5 * 100) + '%' }));
+    const ST = { done: ['已完成', '#e1f1ef', '#0b4a4f'], now: ['進行中', '#1f5f8b', '#ffffff'], next: ['未開始', '#eef2f5', '#5d6876'] };
+    const units = [
+      ['done', '單元 1：主管的 AI 第一課', '影片 · 教材 · 小測驗', '第 1 週'],
+      ['done', '單元 2：找出團隊最值得用 AI 的流程', '影片 · 教材 · 演練 · 作業「流程盤點表」', '第 2 週'],
+      ['now', '單元 3：訂出部門的 AI 使用規範', '影片 · 教材 · 演練 · 小測驗 · 作業「AI 使用規範草稿」', '第 3 週'],
+      ['next', '單元 4：學院實體工作坊｜AI 時代的決策與治理', '實體半日 · 小組演練 · 講師點評', '第 4 週 · 2/24（示意）'],
+      ['next', '單元 5：帶團隊走過變革', '影片 · 教材 · 演練「回應部屬的擔心」 · 作業', '第 5–6 週'],
+      ['next', '單元 6：結訓專題｜部門 AI 導入計畫', '小組報告 · 講師與高階主管評審 · 結訓證書', '第 7–8 週']
+    ].map(([st, n, d, w]) => ({ s: ST[st][0], sBg: ST[st][1], sFg: ST[st][2], n, d, w }));
+    const reading = [
+      ['先分級，再談工具', '把資料分成公開、內部、機密三級。機密資料（客戶、財務、人事）只能進公司內部的 AI 環境，這是規範中最先要寫的一條。', '書', '《可信任的 AI》第 3 章（示意）'],
+      ['每個部門一位 AI 負責人', '負責人審核新用法、彙整問題，每季回報。案例公司發現，有人負責之後，違規用法在三個月內明顯減少。', 'HBR', 'HBR 案例：電子製造商的 AI 護欄（示意）'],
+      ['寫「可以做」比寫「不准做」有效', '先列 5 個鼓勵的用法（會議紀錄、內部問答等），再列 3 條紅線，同仁比較願意照做。', '講堂', '學院講堂：AI 時代的決策與治理（示意）']
+    ].map(([h, t, k, src]) => ({ h, t, src, tagBg: SRC[k][0], tagFg: SRC[k][1] }));
+    return {
+      tabs, steps, quiz, units, reading, diag,
+      who: s.tab === 'dash' ? '曜辰科技 HR（虛構）' : '林副總（虛構）· 營運副總經理',
+      isHome: s.tab === 'home', isUnit: s.tab === 'unit', isCoach: s.tab === 'coach', isDash: s.tab === 'dash',
+      s0: s.step === 0, s1: s.step === 1, s2: s.step === 2, s3: s.step === 3, s4: s.step === 4,
+      goUnit: () => this.setState({ tab: 'unit', step: 2 }),
+      goCoach: () => this.setState({ tab: 'coach' }),
+      group: [['林', '林副總（營運）', '單元 3 進行中'], ['陳', '陳協理（研發）', '單元 3 已完成'], ['王', '王經理（財務）', '單元 3 進行中'], ['張', '張處長（業務）', '單元 2 補課中']].map(([i, n, p]) => ({ i, n, p })),
+      hw: [['適用範圍', '哪些人、哪些工作'], ['資料分級', '三級各自能用哪種 AI'], ['鼓勵用法 × 5', '本部門最值得用的情境'], ['紅線 × 3', '絕對不能做的事'], ['負責人與審核', '新用法怎麼申請'], ['出錯怎麼處理', '通報與修正流程']].map(([n, t]) => ({ n, t })),
+      submit: () => this.setState({ submitted: true, done: markDone(4) }),
+      submitLabel: s.submitted ? '已交出，講師預計 3 天內批改' : '交出作業',
+      chat: msgs, answers, done: finished,
+      replyHint: finished ? '演練完成，評分已更新。可以重新演練，試試不同的回答。' : '選一個回答（示意；正式版可自由輸入或用語音回答）',
+      resetChat: () => this.setState({ turn: 0, got: [0, 0, 0], log: [] }),
+      scoreNote: finished ? '本次演練評分（和第 1 次比較）' : '演練完成後顯示分數',
+      rubric,
+      advice: '最需要加強：' + weak + '。建議重讀教材第 2 段，並在單元 4 實體工作坊請講師點評。',
+      kpis: [{ l: '參訓主管', v: '18 位', d: '5 個部門' }, { l: '課程進度', v: '3 / 8 週', d: '全梯平均完成 2.4 個單元' }, { l: '作業繳交率', v: '94%', d: '單元 2：17 / 18 份' }, { l: '演練平均分數', v: '3.4', d: '比入學診斷 +0.8' }],
+      unitDone: [['單元 1', 100], ['單元 2', 94], ['單元 3', 44], ['單元 4 工作坊', 0], ['單元 5', 0], ['單元 6 結訓', 0]].map(([n, v]) => ({ n, w: v + '%' })),
+      maturity: [['AI 基本觀念', 3.1, 3.8], ['治理與風險', 2.0, 2.6], ['流程導入', 2.4, 3.3], ['帶團隊轉型', 2.8, 3.2]]
+        .map(([n, a, b]) => ({ n, a: a.toFixed(1), b: b.toFixed(1), wa: (a / 5 * 100) + '%', wb: (b / 5 * 100) + '%' })),
+      works: [
+        { t: '18 個部門流程已盤點，找出 41 個可用 AI 的流程', d: '最多的是報表彙整（12 個）和客戶回覆（9 個）' },
+        { t: '講師評為優秀：營運部、研發部（匿名摘要可下載）', d: '可作為其他部門的參考範本' },
+        { t: '共同卡關：資料分級', d: '11 位主管在演練中無法說清楚哪些資料能進 AI' }
+      ],
+      recs: [
+        { t: '單元 4 工作坊加開「資料分級」實作 1 小時', d: '針對全梯最弱的能力，由學院講師帶各部門現場分級。' },
+        { t: '結訓後：進階課程或第 2 梯（下一層主管）', d: '依本梯作業成果客製，延續同一套規範與教材。' },
+        { t: '主管共讀＋每月案例討論', d: '以本梯用到的書與 HBR 案例延伸，由 AI 教練產生討論題。' }
+      ],
+      book: () => this.setState({ booked: true }),
+      bookLabel: s.booked ? '已通知課程顧問，2 個工作天內聯繫' : '和課程顧問討論'
+    };
+  }
+}
+
+comp=new Component({});
+draw();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>遠見天下文化事業群 企業主管 AI 學習平台原型（初版）</title>
+<meta name="claude:search" content="遠見天下文化事業群企業主管 AI 學習平台的示意原型初版：主管輸入想解決的管理問題，AI 配出學院講堂、書與 HBR 案例的學習組合，另有 AI 教練對話與企業分析報告。深藍白色系學習平台介面，所有企業、人名與數字皆為假資料。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f3f5f7;overflow-x:clip}
+a{color:#1f5f8b}a:hover{color:#16476a}
+button{font-family:inherit}
+button:focus-visible,input:focus-visible{outline:2px solid #1f5f8b;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:600px){
+.hdr{padding:10px 12px!important;gap:8px!important}
+.tabs{flex-wrap:nowrap!important;overflow-x:auto;flex:1 1 100%!important;scrollbar-width:none}
+.tabs button{min-height:40px!important;padding:6px 14px!important;font-size:14px!important;flex:none;white-space:nowrap}
+.who{font-size:12px!important}
+.note{font-size:12px!important;padding:4px 10px!important}
+.main{padding:16px 12px 40px!important}
+.card{padding:16px!important}
+.h1{font-size:24px!important}
+.grid{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+.kv{font-size:24px!important}
+.bar{grid-template-columns:6.5em minmax(0,1fr) 2.8em!important;gap:8px!important}
+.chat{min-height:160px!important;padding:14px!important}
+.bub{max-width:92%!important}
+.askbtn{width:100%}
+}
+</style>
+</head>
+<body>
+<script>window.addEventListener('error',function(e){var b=document.createElement('div');b.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99;background:#b4372f;color:#fff;font:14px sans-serif;padding:10px';b.textContent='頁面程式錯誤，請截圖給 Chris：'+(e.message||'')+' @'+(e.lineno||'');document.body.appendChild(b)});</script>
+<div id="app"><div style="font-family: 'Noto Sans TC', system-ui, sans-serif; color: #1b2430; background: #f3f5f7; min-height: 100vh; font-size: 15px; line-height: 1.6">
+
+  <div style="background: #13324a; color: #ffffff">
+    <div class="hdr" style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+      <div style="display: flex; flex-direction: column">
+        <span style="font-size: 12px; color: #b9cfe0">遠見天下文化事業群</span>
+        <span style="font-size: 19px; font-weight: 700">主管學習平台</span>
+      </div>
+      <div class="tabs" style="display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 320px">
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: #ffffff; color: #13324a">我的學習</button>
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: transparent; color: #ffffff">AI 教練</button>
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: transparent; color: #ffffff">書的知識庫</button>
+        
+          <button style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: transparent; color: #ffffff">企業分析報告</button>
+        
+      </div>
+      <div class="who" style="font-size: 13px; color: #d5e3ee">登入企業：曜辰科技（虛構）</div>
+    </div>
+  </div>
+  <div class="note" style="background: #fff4d6; color: #5a4300; font-size: 13px; text-align: center; padding: 6px 16px">示意原型：企業、人名、課程、書目、案例名稱與數字全為假資料，不含任何客戶資料。</div>
+
+  <div class="main" style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 56px">
+
+    
+      <div style="display: flex; flex-direction: column; gap: 22px">
+        <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 24px">
+          <p style="margin: 0; color: #5d6876; font-size: 14px">早安，林副總（虛構）｜營運副總經理</p>
+          <h1 class="h1" style="margin: 4px 0 14px; font-size: 32px; line-height: 1.2">這個月，你想解決什麼管理問題？</h1>
+          <form style="display: flex; flex-wrap: wrap; gap: 10px">
+            <label for="q" style="position: absolute; left: -9999px">輸入你想解決的問題</label>
+            <input id="q" value="" placeholder="例如：導入 AI，我該怎麼訂治理規則？" style="flex: 1 1 360px; min-height: 48px; font-size: 16px; padding: 10px 14px; border: 1px solid #b8c3cf; border-radius: 8px; font-family: inherit">
+            <button class="askbtn" type="submit" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 16px; font-weight: 700; cursor: pointer">AI 幫我配學習組合</button>
+          </form>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px">
+            <span style="font-size: 13px; color: #5d6876">常見主題：</span>
+            
+              <button style="min-height: 40px; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; border: 1px solid #1f5f8b; background: #1f5f8b; color: #ffffff">AI 治理</button>
+            
+              <button style="min-height: 40px; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; border: 1px solid #b8c3cf; background: #ffffff; color: #1b2430">帶團隊 AI 轉型</button>
+            
+              <button style="min-height: 40px; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; border: 1px solid #b8c3cf; background: #ffffff; color: #1b2430">跨部門溝通</button>
+            
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px">
+          <h2 style="margin: 0; font-size: 22px">為你配好的學習組合：導入生成式 AI 的治理與風險</h2>
+          <span style="font-size: 13px; color: #5d6876">AI 依你的職務、產業與提問配對 · 約 6 小時 / 4 週</span>
+        </div>
+
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+          
+            <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+              <div style="display: flex; align-items: center; gap: 8px">
+                <span style="font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 6px; background: #e3eef6; color: #13324a">學院講堂</span>
+                <span style="font-size: 12px; color: #5d6876">領導影響力學院</span>
+              </div>
+              <div style="font-size: 17px; font-weight: 700; line-height: 1.4">AI 時代的決策與治理：高階主管工作坊<span style="font-size: 12px; font-weight: 400; color: #5d6876">（示意）</span></div>
+              <div style="font-size: 13px; color: #5d6876">實體半日 + 線上精華 40 分鐘</div>
+              <div style="font-size: 14px; background: #f3f5f7; border-radius: 8px; padding: 8px 10px"><b style="color: #1f5f8b">為什麼推薦：</b>你提到「規則怎麼訂」，這堂課用製造業情境走一次治理框架。</div>
+              <div style="font-size: 13px; color: #13324a; margin-top: auto">可加購：企業包班（示意）</div>
+            </div>
+          
+            <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+              <div style="display: flex; align-items: center; gap: 8px">
+                <span style="font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 6px; background: #fde9d9; color: #7a3410">天下文化書</span>
+                <span style="font-size: 12px; color: #5d6876">天下文化</span>
+              </div>
+              <div style="font-size: 17px; font-weight: 700; line-height: 1.4">《可信任的 AI：主管的第一本治理手冊》<span style="font-size: 12px; font-weight: 400; color: #5d6876">（示意）</span></div>
+              <div style="font-size: 13px; color: #5d6876">書摘 15 分鐘 · 全書約 6 小時</div>
+              <div style="font-size: 14px; background: #f3f5f7; border-radius: 8px; padding: 8px 10px"><b style="color: #1f5f8b">為什麼推薦：</b>第 3、5 章的分級授權表，可以直接改成貴部門的使用規範。</div>
+              <div style="font-size: 13px; color: #13324a; margin-top: auto">企業團購書單（示意）</div>
+            </div>
+          
+            <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+              <div style="display: flex; align-items: center; gap: 8px">
+                <span style="font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 6px; background: #e1f1ef; color: #0b4a4f">HBR 案例</span>
+                <span style="font-size: 12px; color: #5d6876">哈佛商業評論</span>
+              </div>
+              <div style="font-size: 17px; font-weight: 700; line-height: 1.4">一家電子製造商如何為生成式 AI 設下護欄<span style="font-size: 12px; font-weight: 400; color: #5d6876">（示意）</span></div>
+              <div style="font-size: 13px; color: #5d6876">案例 20 分鐘 · 附討論指引</div>
+              <div style="font-size: 14px; background: #f3f5f7; border-radius: 8px; padding: 8px 10px"><b style="color: #1f5f8b">為什麼推薦：</b>同產業、同規模，看他們第一年踩到的三個坑。</div>
+              <div style="font-size: 13px; color: #13324a; margin-top: auto">可用於主管讀書會</div>
+            </div>
+          
+        </div>
+
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 8px; font-size: 17px">一頁學習重點</h3>
+            <ol style="margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px">
+              <li>先分級：哪些資料能進 AI、哪些不能，比挑工具更重要。</li><li>指定負責人：每個部門一位 AI 窗口，負責審核新用法。</li><li>從低風險用法開始，例如會議紀錄、內部問答，三個月後再擴大。</li>
+            </ol>
+          </div>
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 8px; font-size: 17px">帶回團隊的討論題</h3>
+            <ul style="margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px">
+              <li>我們部門哪三種資料絕對不能放進外部 AI？</li><li>如果同仁用 AI 寫錯報告，誰負責？流程怎麼補？</li>
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px">
+              <button style="min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 15px; cursor: pointer">找 AI 教練練習這個主題</button>
+              <button style="min-height: 44px; padding: 0 18px; border: 1px solid #b8c3cf; border-radius: 8px; background: #ffffff; color: #1b2430; font-size: 15px; cursor: pointer">加入本月學習計畫</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+          <h3 style="margin: 0 0 12px; font-size: 17px">4 週學習路徑</h3>
+          <div class="g2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
+            
+              <div style="border-top: 3px solid #1f5f8b; padding-top: 8px">
+                <div style="font-size: 13px; color: #1f5f8b; font-weight: 700">第 1 週</div>
+                <div style="font-size: 14px">讀書摘＋案例，完成自評</div>
+              </div>
+            
+              <div style="border-top: 3px solid #1f5f8b; padding-top: 8px">
+                <div style="font-size: 13px; color: #1f5f8b; font-weight: 700">第 2 週</div>
+                <div style="font-size: 14px">和 AI 教練演練「向董事會說明 AI 風險」</div>
+              </div>
+            
+              <div style="border-top: 3px solid #1f5f8b; padding-top: 8px">
+                <div style="font-size: 13px; color: #1f5f8b; font-weight: 700">第 3 週</div>
+                <div style="font-size: 14px">參加學院工作坊（實體半日）</div>
+              </div>
+            
+              <div style="border-top: 3px solid #1f5f8b; padding-top: 8px">
+                <div style="font-size: 13px; color: #1f5f8b; font-weight: 700">第 4 週</div>
+                <div style="font-size: 14px">帶團隊討論，交出部門 AI 使用規範草稿</div>
+              </div>
+            
+          </div>
+        </div>
+      </div>
+    
+
+    
+
+    
+
+    
+
+  </div>
+</div></div>
+<template id="tpl">
+<div style="font-family: 'Noto Sans TC', system-ui, sans-serif; color: #1b2430; background: #f3f5f7; min-height: 100vh; font-size: 15px; line-height: 1.6">
+
+  <div style="background: #13324a; color: #ffffff">
+    <div class="hdr" style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px">
+      <div style="display: flex; flex-direction: column">
+        <span style="font-size: 12px; color: #b9cfe0">遠見天下文化事業群</span>
+        <span style="font-size: 19px; font-weight: 700">主管學習平台</span>
+      </div>
+      <div class="tabs" style="display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 320px">
+        <sc-for list="{{tabs}}" as="tab" hint-placeholder-count="3">
+          <button onClick="{{tab.pick}}" style="min-height: 44px; padding: 8px 16px; border-radius: 999px; border: 1px solid #3d6280; cursor: pointer; font-size: 15px; background: {{tab.bg}}; color: {{tab.fg}}">{{tab.label}}</button>
+        </sc-for>
+      </div>
+      <div class="who" style="font-size: 13px; color: #d5e3ee">登入企業：曜辰科技（虛構）</div>
+    </div>
+  </div>
+  <div class="note" style="background: #fff4d6; color: #5a4300; font-size: 13px; text-align: center; padding: 6px 16px">示意原型：企業、人名、課程、書目、案例名稱與數字全為假資料，不含任何客戶資料。</div>
+
+  <div class="main" style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 56px">
+
+    <sc-if value="{{isHome}}" hint-placeholder-val="{{ true }}">
+      <div style="display: flex; flex-direction: column; gap: 22px">
+        <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 24px">
+          <p style="margin: 0; color: #5d6876; font-size: 14px">早安，林副總（虛構）｜營運副總經理</p>
+          <h1 class="h1" style="margin: 4px 0 14px; font-size: 32px; line-height: 1.2">這個月，你想解決什麼管理問題？</h1>
+          <form onSubmit="{{ask}}" style="display: flex; flex-wrap: wrap; gap: 10px">
+            <label for="q" style="position: absolute; left: -9999px">輸入你想解決的問題</label>
+            <input id="q" value="{{q}}" onChange="{{onQ}}" placeholder="例如：導入 AI，我該怎麼訂治理規則？" style="flex: 1 1 360px; min-height: 48px; font-size: 16px; padding: 10px 14px; border: 1px solid #b8c3cf; border-radius: 8px; font-family: inherit">
+            <button class="askbtn" type="submit" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 16px; font-weight: 700; cursor: pointer">AI 幫我配學習組合</button>
+          </form>
+          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px">
+            <span style="font-size: 13px; color: #5d6876">常見主題：</span>
+            <sc-for list="{{topics}}" as="t" hint-placeholder-count="4">
+              <button onClick="{{t.pick}}" style="min-height: 40px; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; border: 1px solid {{t.bd}}; background: {{t.bg}}; color: {{t.fg}}">{{t.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px">
+          <h2 style="margin: 0; font-size: 22px">為你配好的學習組合：{{b.title}}</h2>
+          <span style="font-size: 13px; color: #5d6876">AI 依你的職務、產業與提問配對 · 約 {{b.hours}}</span>
+        </div>
+
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+          <sc-for list="{{b.items}}" as="it" hint-placeholder-count="3">
+            <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 8px">
+              <div style="display: flex; align-items: center; gap: 8px">
+                <span style="font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 6px; background: {{it.tagBg}}; color: {{it.tagFg}}">{{it.kind}}</span>
+                <span style="font-size: 12px; color: #5d6876">{{it.src}}</span>
+              </div>
+              <div style="font-size: 17px; font-weight: 700; line-height: 1.4">{{it.title}}<span style="font-size: 12px; font-weight: 400; color: #5d6876">（示意）</span></div>
+              <div style="font-size: 13px; color: #5d6876">{{it.meta}}</div>
+              <div style="font-size: 14px; background: #f3f5f7; border-radius: 8px; padding: 8px 10px"><b style="color: #1f5f8b">為什麼推薦：</b>{{it.why}}</div>
+              <div style="font-size: 13px; color: #13324a; margin-top: auto">{{it.cta}}</div>
+            </div>
+          </sc-for>
+        </div>
+
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 8px; font-size: 17px">一頁學習重點</h3>
+            <ol style="margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 6px">
+              <sc-for list="{{b.points}}" as="p" hint-placeholder-count="3"><li>{{p}}</li></sc-for>
+            </ol>
+          </div>
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 8px; font-size: 17px">帶回團隊的討論題</h3>
+            <ul style="margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px">
+              <sc-for list="{{b.qs}}" as="x" hint-placeholder-count="2"><li>{{x}}</li></sc-for>
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px">
+              <button onClick="{{toCoach}}" style="min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 15px; cursor: pointer">找 AI 教練練習這個主題</button>
+              <button onClick="{{add}}" style="min-height: 44px; padding: 0 18px; border: 1px solid #b8c3cf; border-radius: 8px; background: #ffffff; color: #1b2430; font-size: 15px; cursor: pointer">{{addLabel}}</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+          <h3 style="margin: 0 0 12px; font-size: 17px">4 週學習路徑</h3>
+          <div class="g2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
+            <sc-for list="{{b.weeks}}" as="w" hint-placeholder-count="4">
+              <div style="border-top: 3px solid #1f5f8b; padding-top: 8px">
+                <div style="font-size: 13px; color: #1f5f8b; font-weight: 700">{{w.n}}</div>
+                <div style="font-size: 14px">{{w.t}}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isCoach}}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+        <div style="flex: 999 1 560px; min-width: 0; background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; display: flex; flex-direction: column">
+          <div style="padding: 16px 20px; border-bottom: 1px solid #d9dfe6">
+            <div style="font-size: 19px; font-weight: 700">AI 教練｜{{b.title}}</div>
+            <div style="font-size: 13px; color: #5d6876">教練只引用遠見天下文化事業群授權內容（講堂、書、HBR 案例）回答；對話內容不提供給公司，公司只看彙總數字。</div>
+          </div>
+          <div class="chat" style="padding: 20px; display: flex; flex-direction: column; gap: 12px; min-height: 360px">
+            <sc-for list="{{chat}}" as="m" hint-placeholder-count="3">
+              <div style="display: flex; justify-content: {{m.align}}">
+                <div class="bub" style="max-width: 82%; padding: 10px 14px; border-radius: 12px; white-space: pre-line; background: {{m.bg}}; color: {{m.fg}}"><div style="font-size: 12px; opacity: .8; margin-bottom: 2px">{{m.who}}</div>{{m.text}}<sc-if value="{{m.hasSrc}}" hint-placeholder-val="{{ false }}"><div style="font-size: 12px; margin-top: 6px; color: #1f5f8b">出處：{{m.src}}</div></sc-if><sc-if value="{{m.canPlay}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{m.play}}" style="display: block; margin-top: 6px; min-height: 32px; padding: 2px 10px; border: 1px solid #b8c3cf; border-radius: 6px; background: #ffffff; color: #13324a; font-size: 13px; cursor: pointer">{{m.playLabel}}</button></sc-if>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <div style="padding: 14px 20px; border-top: 1px solid #d9dfe6; display: flex; flex-direction: column; gap: 10px">
+            <form onSubmit="{{send}}" style="display: flex; flex-wrap: wrap; gap: 8px">
+              <label for="coachq" style="position: absolute; left: -9999px">問 AI 教練</label>
+              <input id="coachq" value="{{draft}}" onChange="{{onDraft}}" placeholder="{{inputPh}}" style="flex: 1 1 280px; min-height: 48px; font-size: 16px; padding: 10px 14px; border: 1px solid #b8c3cf; border-radius: 8px; font-family: inherit">
+              <sc-if value="{{hasMic}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{mic}}" style="min-height: 48px; padding: 0 16px; border-radius: 8px; font-size: 15px; cursor: pointer; border: 1px solid #1f5f8b; background: {{micBg}}; color: {{micFg}}">{{micLabel}}</button></sc-if>
+              <button type="submit" style="min-height: 48px; padding: 0 20px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 15px; font-weight: 700; cursor: pointer">{{sendLabel}}</button>
+            </form>
+            <span style="font-size: 13px; color: #5d6876">{{replyHint}}</span>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <sc-for list="{{replies}}" as="r" hint-placeholder-count="2">
+                <button onClick="{{r.pick}}" style="min-height: 44px; padding: 6px 14px; border: 1px solid #1f5f8b; border-radius: 8px; background: #e3eef6; color: #13324a; font-size: 14px; cursor: pointer; text-align: left">{{r.ask}}</button>
+              </sc-for>
+              <sc-if value="{{canSpeak}}" hint-placeholder-val="{{ false }}"><button onClick="{{toggleVoice}}" style="min-height: 44px; padding: 6px 14px; border: 1px solid #b8c3cf; border-radius: 8px; background: #ffffff; color: #13324a; font-size: 14px; cursor: pointer">{{voiceLabel}}</button></sc-if>
+              <button onClick="{{resetChat}}" style="min-height: 44px; padding: 6px 14px; border: 1px solid #b8c3cf; border-radius: 8px; background: #ffffff; color: #5d6876; font-size: 14px; cursor: pointer">重新開始</button>
+            </div>
+          </div>
+        </div>
+        <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 16px">
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 18px">
+            <div style="font-size: 16px; font-weight: 700; margin-bottom: 8px">教練模式</div>
+            <sc-for list="{{modes}}" as="md" hint-placeholder-count="3">
+              <div style="padding: 8px 0; border-top: 1px dashed #d9dfe6"><b>{{md.n}}</b><div style="font-size: 13px; color: #5d6876">{{md.d}}</div></div>
+            </sc-for>
+          </div>
+          <div style="background: #13324a; color: #ffffff; border-radius: 12px; padding: 18px">
+            <div style="font-size: 13px; color: #b9cfe0">教練建議的下一步</div>
+            <div style="font-size: 16px; font-weight: 700; margin: 4px 0">{{b.next}}</div>
+            <div style="font-size: 13px; color: #d5e3ee">真人教練與實體講堂由領導影響力學院提供（示意）</div>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isBook}}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-direction: column; gap: 18px">
+        <div class="card" style="background: #13324a; color: #ffffff; border-radius: 12px; padding: 24px">
+          <div style="font-size: 13px; color: #b9cfe0">天下文化 · 書的知識庫（示意）</div>
+          <h1 class="h1" style="margin: 4px 0 6px; font-size: 30px; line-height: 1.25">一本書，拆成主管隨時查得到的服務</h1>
+          <div style="font-size: 15px; color: #d5e3ee">《可信任的 AI：主管的第一本治理手冊》（示意）· 作者：林書衡（虛構）</div>
+          <div class="g2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 16px">
+            <sc-for list="{{bk.stats}}" as="st" hint-placeholder-count="4">
+              <div style="background: #1f4762; border-radius: 10px; padding: 12px">
+                <div class="kv" style="font-size: 28px; font-weight: 700; line-height: 1.2">{{st.v}}</div>
+                <div style="font-size: 13px; color: #d5e3ee">{{st.l}}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+          <span style="font-size: 14px; color: #5d6876">依情境篩選：</span>
+          <sc-for list="{{bk.filters}}" as="f" hint-placeholder-count="5">
+            <button onClick="{{f.pick}}" style="min-height: 40px; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 14px; border: 1px solid {{f.bd}}; background: {{f.bg}}; color: {{f.fg}}">{{f.label}}</button>
+          </sc-for>
+        </div>
+
+        <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+          <h2 style="margin: 0 0 2px; font-size: 19px">作者觀點卡</h2>
+          <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">一張卡一個觀點，標好章節與適用情境，AI 教練回答時就從這裡引用</p>
+          <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px">
+            <sc-for list="{{bk.cards}}" as="c" hint-placeholder-count="3">
+              <div style="border: 1px solid #d9dfe6; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+                <div style="font-size: 12px; color: #7a3410; font-weight: 700">{{c.ch}}</div>
+                <div style="font-size: 16px; font-weight: 700; line-height: 1.45">{{c.view}}</div>
+                <div style="font-size: 14px; color: #3d4754">{{c.why}}</div>
+                <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto">
+                  <sc-for list="{{c.tags}}" as="tg" hint-placeholder-count="2"><span style="font-size: 12px; padding: 2px 8px; border-radius: 6px; background: #e3eef6; color: #13324a">{{tg}}</span></sc-for>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h2 style="margin: 0 0 2px; font-size: 19px">章節問答</h2>
+            <p style="margin: 0 0 10px; font-size: 13px; color: #5d6876">主管常問的問題，答案都對回書中段落；點問題看答案</p>
+            <sc-for list="{{bk.qa}}" as="x" hint-placeholder-count="3">
+              <div style="border-top: 1px dashed #d9dfe6; padding: 8px 0">
+                <button onClick="{{x.toggle}}" style="width: 100%; min-height: 44px; text-align: left; background: none; border: 0; padding: 4px 0; font-size: 15px; font-weight: 700; color: #1b2430; cursor: pointer; display: flex; gap: 8px"><span style="color: #1f5f8b; flex: none">{{x.mark}}</span><span>{{x.q}}</span></button>
+                <sc-if value="{{x.open}}" hint-placeholder-val="{{ false }}"><div style="font-size: 14px; padding: 2px 0 4px 22px">{{x.a}}<div style="font-size: 12px; color: #7a3410; margin-top: 4px">{{x.ch}}</div></div></sc-if>
+              </div>
+            </sc-for>
+          </div>
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h2 style="margin: 0 0 2px; font-size: 19px">給企業讀者的決策清單</h2>
+            <p style="margin: 0 0 10px; font-size: 13px; color: #5d6876">{{bk.listTitle}}（點選打勾，帶回部門會議用）</p>
+            <sc-for list="{{bk.checks}}" as="k" hint-placeholder-count="5">
+              <button onClick="{{k.toggle}}" style="width: 100%; min-height: 44px; display: flex; gap: 10px; align-items: flex-start; text-align: left; background: none; border: 0; border-top: 1px dashed #d9dfe6; padding: 8px 0; font-size: 15px; color: #1b2430; cursor: pointer">
+                <span style="flex: none; width: 22px; height: 22px; border-radius: 5px; border: 2px solid #0b5d63; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; background: {{k.bg}}; color: #ffffff">{{k.mark}}</span><span>{{k.t}}</span>
+              </button>
+            </sc-for>
+            <div style="margin-top: 10px; font-size: 14px; color: #0b4a4f; font-weight: 700">{{bk.progress}}</div>
+          </div>
+        </div>
+
+        <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+          <h2 style="margin: 0 0 2px; font-size: 19px">為 AI 代理預做的結構化欄位</h2>
+          <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">每張觀點卡背後都是一筆資料。未來企業自己的 AI 助理來查詢時，靠這些欄位找到正確段落並標示出處</p>
+          <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; align-items: start">
+            <div style="display: flex; flex-direction: column; gap: 6px">
+              <sc-for list="{{bk.fields}}" as="fd" hint-placeholder-count="5">
+                <div style="display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 10px; padding: 6px 0; border-top: 1px dashed #d9dfe6; font-size: 14px"><b>{{fd.k}}</b><span>{{fd.v}}</span></div>
+              </sc-for>
+            </div>
+            <div style="background: #13324a; color: #e3eef6; border-radius: 10px; padding: 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; white-space: pre-wrap; overflow-wrap: anywhere">{{bk.json}}</div>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isDash}}" hint-placeholder-val="{{ false }}">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px">
+          <div>
+            <p style="margin: 0; font-size: 14px; color: #5d6876">企業 HR／高階主管看的報告 · 曜辰科技（虛構） · 試用第 6 週</p>
+            <h1 class="h1" style="margin: 4px 0 0; font-size: 30px; line-height: 1.25">主管最關心「AI 治理」，參與率 83%</h1>
+          </div>
+          <span style="font-size: 13px; color: #5d6876">只顯示彙總，不顯示個人對話</span>
+        </div>
+        <div class="g2" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px">
+          <sc-for list="{{kpis}}" as="k" hint-placeholder-count="4">
+            <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 16px">
+              <div style="font-size: 13px; color: #5d6876">{{k.l}}</div>
+              <div class="kv" style="font-size: 32px; font-weight: 700; line-height: 1.2">{{k.v}}</div>
+              <div style="font-size: 13px; color: #1f5f8b">{{k.d}}</div>
+            </div>
+          </sc-for>
+        </div>
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 4px; font-size: 17px">主管關注主題（提問與學習次數）</h3>
+            <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">從主管的提問與選讀內容自動歸類</p>
+            <sc-for list="{{themes}}" as="th" hint-placeholder-count="5">
+              <div class="bar" style="display: grid; grid-template-columns: 8em minmax(0, 1fr) 3em; gap: 10px; align-items: center; padding: 5px 0">
+                <span style="font-size: 14px">{{th.n}}</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 18px"><div style="height: 18px; border-radius: 4px; width: {{th.w}}; background: {{th.c}}"></div></div>
+                <span style="font-size: 14px; text-align: right">{{th.v}}</span>
+              </div>
+            </sc-for>
+          </div>
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 4px; font-size: 17px">各部門參與率</h3>
+            <p style="margin: 0 0 12px; font-size: 13px; color: #5d6876">本週登入並完成至少一份學習包的主管比例</p>
+            <sc-for list="{{depts}}" as="dp" hint-placeholder-count="5">
+              <div class="bar" style="display: grid; grid-template-columns: 8em minmax(0, 1fr) 3em; gap: 10px; align-items: center; padding: 5px 0">
+                <span style="font-size: 14px">{{dp.n}}</span>
+                <div style="background: #eef2f5; border-radius: 4px; height: 18px"><div style="height: 18px; border-radius: 4px; background: #0b5d63; width: {{dp.w}}"></div></div>
+                <span style="font-size: 14px; text-align: right">{{dp.w}}</span>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+        <div class="grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px">
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 12px; font-size: 17px">AI 成熟度前後測（5 分制）</h3>
+            <sc-for list="{{maturity}}" as="mt" hint-placeholder-count="4">
+              <div style="padding: 6px 0; border-top: 1px dashed #d9dfe6">
+                <div style="display: flex; justify-content: space-between; font-size: 14px"><span>{{mt.n}}</span><span><span style="color: #5d6876">{{mt.a}}</span> → <b>{{mt.b}}</b></span></div>
+                <div style="position: relative; height: 10px; background: #eef2f5; border-radius: 5px; margin-top: 4px">
+                  <div style="position: absolute; left: 0; top: 0; height: 10px; border-radius: 5px; background: #1f5f8b; width: {{mt.wb}}"></div>
+                  <div style="position: absolute; left: 0; top: 0; height: 10px; border-radius: 5px; background: #9fb6c8; width: {{mt.wa}}"></div>
+                </div>
+              </div>
+            </sc-for>
+            <p style="margin: 10px 0 0; font-size: 12px; color: #5d6876">淺色＝第 1 週，深色＝第 6 週</p>
+          </div>
+          <div class="card" style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 12px; padding: 20px">
+            <h3 style="margin: 0 0 12px; font-size: 17px">建議貴公司的下一步</h3>
+            <sc-for list="{{recs}}" as="rc" hint-placeholder-count="3">
+              <div style="padding: 10px 0; border-top: 1px dashed #d9dfe6; display: flex; gap: 10px; align-items: flex-start">
+                <span style="flex: none; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: {{rc.tagBg}}; color: {{rc.tagFg}}">{{rc.k}}</span>
+                <div><b>{{rc.t}}</b><div style="font-size: 13px; color: #5d6876">{{rc.d}}</div></div>
+              </div>
+            </sc-for>
+            <button onClick="{{book}}" style="margin-top: 12px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: #1f5f8b; color: #ffffff; font-size: 15px; cursor: pointer">{{bookLabel}}</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+  </div>
+</div>
+
+</template>
+<script>
+{
+let comp;
+const app=document.getElementById('app');
+const tpl=document.getElementById('tpl').content;
+class DCLogic{constructor(p){this.props=p||{};this.state={}}setState(o){Object.assign(this.state,o);draw()}}
+window.DCLogic=DCLogic;
+const look=(p,sc)=>{p=p.trim();if(p==='true')return true;if(p==='false')return false;let v=sc;for(const k of p.split('.')){if(v==null)return undefined;v=v[k]}return v};
+const whole=t=>{const m=/^\s*\{\{([^}]+)\}\}\s*$/.exec(t||'');return m&&m[1]};
+const interp=(t,sc)=>t.replace(/\{\{([^}]+)\}\}/g,(_,p)=>{const v=look(p,sc);return v==null?'':String(v)});
+function render(n,sc,out){
+  if(n.nodeType===3){out.push(document.createTextNode(interp(n.data,sc)));return}
+  if(n.nodeType!==1)return;
+  const tag=n.localName;
+  if(tag==='sc-for'){const list=look(whole(n.getAttribute('list')),sc)||[];const as=n.getAttribute('as');list.forEach((it,i)=>{const s2=Object.assign({},sc,{[as]:it,$index:i});n.childNodes.forEach(c=>render(c,s2,out))});return}
+  if(tag==='sc-if'){if(look(whole(n.getAttribute('value')),sc))n.childNodes.forEach(c=>render(c,sc,out));return}
+  const el=n.namespaceURI==='http://www.w3.org/1999/xhtml'?document.createElement(tag):document.createElementNS(n.namespaceURI,n.tagName);
+  for(const a of n.attributes){
+    if(a.name.startsWith('hint-'))continue;
+    const w=whole(a.value);
+    if(/^on/i.test(a.name)&&w){const f=look(w,sc);if(typeof f==='function'){let ev=a.name.slice(2).toLowerCase();if(ev==='change'&&tag==='input')ev='input';el.addEventListener(ev,f)};continue}
+    el.setAttribute(a.name,interp(a.value,sc));
+  }
+  const kids=[];n.childNodes.forEach(c=>render(c,sc,kids));kids.forEach(k=>el.appendChild(k));out.push(el);
+}
+function draw(){const ae=document.activeElement,id=ae&&ae.id,pos=ae&&ae.selectionStart;const sc=comp.renderVals();const out=[];tpl.childNodes.forEach(c=>render(c,sc,out));app.textContent='';out.forEach(o=>app.appendChild(o));if(id){const e=document.getElementById(id);if(e){e.focus();if(pos!=null&&e.setSelectionRange)e.setSelectionRange(pos,pos)}}}
+
+
+
+
+
+
+
+const KIND = {
+  '學院講堂': ['#e3eef6', '#13324a'],
+  '天下文化書': ['#fde9d9', '#7a3410'],
+  'HBR 案例': ['#e1f1ef', '#0b4a4f']
+};
+const TOPICS = {
+  gov: {
+    label: 'AI 治理', title: '導入生成式 AI 的治理與風險', hours: '6 小時 / 4 週',
+    items: [
+      { kind: '學院講堂', src: '領導影響力學院', title: 'AI 時代的決策與治理：高階主管工作坊', meta: '實體半日 + 線上精華 40 分鐘', why: '你提到「規則怎麼訂」，這堂課用製造業情境走一次治理框架。', cta: '可加購：企業包班（示意）' },
+      { kind: '天下文化書', src: '天下文化', title: '《可信任的 AI：主管的第一本治理手冊》', meta: '書摘 15 分鐘 · 全書約 6 小時', why: '第 3、5 章的分級授權表，可以直接改成貴部門的使用規範。', cta: '企業團購書單（示意）' },
+      { kind: 'HBR 案例', src: '哈佛商業評論', title: '一家電子製造商如何為生成式 AI 設下護欄', meta: '案例 20 分鐘 · 附討論指引', why: '同產業、同規模，看他們第一年踩到的三個坑。', cta: '可用於主管讀書會' }
+    ],
+    points: ['先分級：哪些資料能進 AI、哪些不能，比挑工具更重要。', '指定負責人：每個部門一位 AI 窗口，負責審核新用法。', '從低風險用法開始，例如會議紀錄、內部問答，三個月後再擴大。'],
+    qs: ['我們部門哪三種資料絕對不能放進外部 AI？', '如果同仁用 AI 寫錯報告，誰負責？流程怎麼補？'],
+    weeks: [{ n: '第 1 週', t: '讀書摘＋案例，完成自評' }, { n: '第 2 週', t: '和 AI 教練演練「向董事會說明 AI 風險」' }, { n: '第 3 週', t: '參加學院工作坊（實體半日）' }, { n: '第 4 週', t: '帶團隊討論，交出部門 AI 使用規範草稿' }],
+    next: '報名 1/22 學院「AI 治理工作坊」（示意）',
+    script: [
+      { ask: '我要向董事會說明 AI 風險，怎麼開場？', reply: '建議用「機會、風險、我們的護欄」三段開場。先講一個具體機會（例如客服回覆時間縮短），再講兩個最可能發生的風險，最後說明你們已經有的分級規則。要不要我扮演董事，問你三個尖銳問題？', src: '《可信任的 AI》第 3 章（示意）' },
+      { ask: '好，請你扮演董事問我。', reply: '董事：「如果員工把客戶資料丟進外部 AI，公司要負什麼責任？你們怎麼知道有沒有發生？」\n\n你可以試著先回答，我再幫你補強。案例中那家製造商的做法是：先封鎖外部工具，再開放公司內部版本。', src: 'HBR 案例：電子製造商的 AI 護欄（示意）' },
+      { ask: '同仁反彈說規定太多，怎麼辦？', reply: '把規定換成「可以做的清單」。研究和案例都指出，先公布 5 個鼓勵的用法，再列 3 條紅線，接受度比一長串禁止事項高。這部分在學院工作坊有分組演練，建議你帶兩位部門主管一起參加。', src: '學院講堂：AI 時代的決策與治理（示意）' }
+    ]
+  },
+  lead: {
+    label: '帶團隊 AI 轉型', title: '帶團隊走過 AI 轉型', hours: '5 小時 / 4 週',
+    items: [
+      { kind: '學院講堂', src: '領導影響力學院', title: '變革領導：讓團隊願意用新工具', meta: '線上直播 2 小時', why: '你的團隊年資差異大，課程有跨世代溝通的演練。', cta: '可加購：真人教練 1 對 1（示意）' },
+      { kind: '天下文化書', src: '天下文化', title: '《人機協作的團隊》', meta: '書摘 15 分鐘', why: '提供「先選一個流程、做出成果再擴大」的步驟。', cta: '企業團購書單（示意）' },
+      { kind: 'HBR 案例', src: '哈佛商業評論', title: '一家銀行讓 2,000 名員工用上 AI 的 90 天', meta: '案例 25 分鐘', why: '看他們如何挑選種子同仁並衡量成效。', cta: '可用於主管讀書會' }
+    ],
+    points: ['先挑一個人人都痛的流程，不要一次全面導入。', '找 3–5 位種子同仁，讓他們示範給其他人看。', '用時間節省或錯誤減少衡量，不要只看使用人數。'],
+    qs: ['我們團隊每週最耗時、最重複的工作是什麼？', '誰最適合當種子同仁？'],
+    weeks: [{ n: '第 1 週', t: '讀書摘，盤點團隊流程' }, { n: '第 2 週', t: '和 AI 教練規劃 90 天試行' }, { n: '第 3 週', t: '參加學院直播課' }, { n: '第 4 週', t: '團隊啟動會，交出試行計畫' }],
+    next: '預約學院真人教練 1 對 1（示意）',
+    script: [
+      { ask: '團隊有人怕被 AI 取代，我該怎麼說？', reply: '先承認擔心是合理的，再說清楚「AI 做什麼、人做什麼」。案例中的銀行公開承諾不因 AI 裁員，並把省下的時間拿去做客戶拜訪。你可以先想想：你的團隊省下時間後，最該做的是什麼？', src: 'HBR 案例：銀行的 90 天（示意）' },
+      { ask: '要怎麼挑第一個試行的流程？', reply: '用兩個條件篩：每週至少重複 5 次、做錯了影響不大。符合的通常是會議紀錄、週報彙整、內部問答。', src: '《人機協作的團隊》第 2 章（示意）' }
+    ]
+  },
+  comm: {
+    label: '跨部門溝通', title: '推動跨部門合作', hours: '4 小時 / 4 週',
+    items: [
+      { kind: '學院講堂', src: '領導影響力學院', title: '沒有職權的影響力', meta: '實體一日', why: '你提到需要說服平行部門，這堂課專講橫向影響力。', cta: '可加購：企業包班（示意）' },
+      { kind: '天下文化書', src: '天下文化', title: '《對話的力量》', meta: '書摘 12 分鐘', why: '提供困難對話的開場句型。', cta: '企業團購書單（示意）' },
+      { kind: 'HBR 案例', src: '哈佛商業評論', title: '當研發與業務目標衝突時', meta: '案例 20 分鐘', why: '和你的處境相近：兩個部門 KPI 不一致。', cta: '可用於主管讀書會' }
+    ],
+    points: ['先找共同目標，再談各自的資源。', '把爭議拆成小問題，一次只談一件事。', '會後 24 小時內寄出共識紀錄。'],
+    qs: ['我和哪個部門的目標最常衝突？共同目標是什麼？', '下次會議我想先談哪一件事？'],
+    weeks: [{ n: '第 1 週', t: '讀書摘與案例' }, { n: '第 2 週', t: '和 AI 教練演練困難對話' }, { n: '第 3 週', t: '參加學院一日課' }, { n: '第 4 週', t: '實際開一次跨部門會議並回報' }],
+    next: '報名學院「沒有職權的影響力」（示意）',
+    script: [
+      { ask: '業務主管一直不配合，我該怎麼開口？', reply: '試試這個開場：「我們都想讓這季營收達標，我這邊卡在 X，想聽聽你那邊的限制。」先問對方的限制，對方比較不會防衛。要不要我扮演業務主管跟你演練？', src: '《對話的力量》第 4 章（示意）' },
+      { ask: '好，請你扮演業務主管。', reply: '業務主管：「你們研發每次都說要再三個月，客戶等不了。」\n\n先別急著解釋時程，試著回應他的壓力來源，再提出一個可以先交付的小版本。', src: 'HBR 案例：研發與業務目標衝突（示意）' }
+    ]
+  }
+};
+const ORDER = ['gov', 'lead', 'comm'];
+
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { tab: 'home', topic: 'gov', q: '', added: false, booked: false, chat: null, used: 0, bf: 'all', qa: 0, chk: [], draft: '', busy: false, listening: false, voice: true, playing: -1, ai: false, mic: false, spk: false };
+    this.base = '';
+    setTimeout(() => this.init(), 0);
+  }
+  async init() {
+    const c = window.claude;
+    if (!c || !c.use) { if (window.speechSynthesis) this.setState({ spk: true }); return; }
+    c.use('tts').then((t) => { this.tts = t; if (t || window.speechSynthesis) this.setState({ spk: true }); if (t && t.onState) t.onState(({ state }) => { if (state === 'idle') this.setState({ playing: -1 }); }); }).catch(() => {});
+    c.use('dictation').then((d) => { if (!d) return; this.dict = d; d.onPartial(({ text }) => this.setState({ draft: this.base + text })); d.onFinal(({ text }) => { this.base = this.base + text; this.setState({ draft: this.base }); }); d.onState(({ state }) => this.setState({ listening: state === 'listening' })); this.setState({ mic: true }); }).catch(() => {});
+    c.use('sample').then((sm) => { if (sm) { this.sample = sm; this.setState({ ai: true }); } }).catch(() => {});
+    if (window.speechSynthesis) this.setState({ spk: true });
+  }
+  speak(text, i) {
+    const clean = text.replace(/\n+/g, ' ');
+    this.setState({ playing: i });
+    if (this.tts) { this.tts.speak(clean, { language: 'zh-TW' }).catch(() => this.webSpeak(clean)).finally(() => this.setState({ playing: -1 })); return; }
+    this.webSpeak(clean);
+  }
+  webSpeak(clean) {
+    const ss = window.speechSynthesis; if (!ss) { this.setState({ playing: -1 }); return; }
+    ss.cancel(); const u = new SpeechSynthesisUtterance(clean); u.lang = 'zh-TW'; u.onend = () => this.setState({ playing: -1 }); ss.speak(u);
+  }
+  stopSpeak() { if (this.tts) this.tts.stop(); if (window.speechSynthesis) window.speechSynthesis.cancel(); this.setState({ playing: -1 }); }
+  async ask(text) {
+    const t = TOPICS[this.state.topic];
+    const base = (this.state.chat || this.firstMsg(t)).concat([{ me: true, text, src: '' }]);
+    this.setState({ chat: base, draft: '', busy: true });
+    this.base = '';
+    let reply, src = '';
+    if (this.sample) {
+      const mat = t.items.map((it) => it.kind + '「' + it.title + '」：' + it.why).join('\n') + '\n重點：' + t.points.join('；') + '\n' + t.script.map((x) => '問：' + x.ask + ' 答：' + x.reply + '（出處：' + x.src + '）').join('\n');
+      const history = base.map((m) => (m.me ? '主管：' : '教練：') + m.text).join('\n');
+      const prompt = '你是「遠見天下文化事業群主管學習平台」的 AI 教練（示意原型），對象是企業營運副總林副總。本週主題：「' + t.title + '」。只根據下面的示意教材回答，不要編造其他書名或案例；教材沒有的就給一般性的管理建議並說明。用繁體中文、口語、120 字以內，最後一句可以反問或邀請演練。最後另起一行寫「出處：」加上最相關的一項教材名稱（加「（示意）」）。\n\n示意教材：\n' + mat + '\n\n對話紀錄：\n' + history + '\n\n請以教練身分回覆最後一則主管的話。';
+      try { const r = await this.sample(prompt, { modelTier: 'quick', cache: false }); reply = r.text.trim(); } catch (e) { reply = null; }
+    }
+    if (reply) {
+      const m = reply.match(/\n?出處：(.+)\s*$/);
+      if (m) { src = m[1].trim(); reply = reply.slice(0, m.index).trim(); }
+    } else {
+      const hit = t.script.find((x) => x.ask === text) || t.script[0];
+      reply = hit.reply; src = hit.src;
+    }
+    const chat = base.concat([{ me: false, text: reply, src }]);
+    this.setState({ chat, busy: false });
+    if (this.state.voice && this.state.spk) this.speak(reply, chat.length - 1);
+  }
+
+  pickTopic(k) { this.setState({ topic: k, added: false, chat: null, used: 0 }); }
+  firstMsg(t) {
+    return [{ me: false, text: '林副總好，我是你的 AI 教練。這週我們聚焦「' + t.title + '」。你可以從下面的問題開始，或直接告訴我你遇到的狀況。', src: '' }];
+  }
+  bookVals() {
+    const s = this.state;
+    const F = [['all', '全部'], ['rule', '訂定規範'], ['board', '向董事會報告'], ['roll', '推動導入'], ['risk', '風險處理']];
+    const name = (k) => F.find((f) => f[0] === k)[1];
+    const CARDS = [
+      { ch: '第 1 章', view: 'AI 治理的第一步是資料分級，不是挑工具。', why: '先講清楚哪些資料能進 AI，後面的規範、採購、教育訓練才有依據。', tags: ['rule', 'risk'] },
+      { ch: '第 2 章', view: '每個部門都需要一位 AI 負責人。', why: '有人審核新用法、彙整問題，違規用法才會真的下降。', tags: ['rule', 'roll'] },
+      { ch: '第 3 章', view: '寫「可以做」的清單，比寫「不准做」有效。', why: '先列鼓勵用法，再列少數紅線，同仁接受度明顯提高。', tags: ['rule', 'roll'] },
+      { ch: '第 4 章', view: '對董事會只講三件事：機會、風險、我們的護欄。', why: '董事要的是判斷依據，不是技術細節。', tags: ['board'] },
+      { ch: '第 5 章', view: '出錯時，先止血、再通報、最後修規則。', why: '把處理順序事先寫好，比事後追究責任更重要。', tags: ['risk'] },
+      { ch: '第 6 章', view: '第一個試點要選「重複多、錯了影響小」的流程。', why: '會議紀錄、內部問答、週報彙整都是好起點。', tags: ['roll', 'board'] }
+    ];
+    const QA = [
+      { q: '客戶資料可以放進外部 AI 嗎？', a: '不建議。客戶資料屬最高機密級，只能用公司內部、不會拿去訓練模型的 AI 環境。', ch: '出處：第 1 章〈資料分三級〉（示意）', tags: ['rule', 'risk'] },
+      { q: 'AI 負責人要找什麼層級的人？', a: '副理級以上、熟悉部門流程的人，不一定要懂技術；IT 負責提供工具與資安把關。', ch: '出處：第 2 章〈誰來負責〉（示意）', tags: ['rule', 'roll'] },
+      { q: '向董事會報告要準備哪些數字？', a: '三個：試點節省的時間、發生過的風險事件數、下一階段需要的預算。', ch: '出處：第 4 章〈董事會簡報〉（示意）', tags: ['board'] },
+      { q: '同仁用 AI 寫錯報告，誰負責？', a: '使用者負責內容，部門 AI 負責人負責流程；對外文件一律由人最後確認。', ch: '出處：第 5 章〈出錯怎麼辦〉（示意）', tags: ['risk', 'rule'] }
+    ];
+    const CHECK = {
+      all: ['完成部門資料分級（公開／內部／機密）', '指定一位部門 AI 負責人', '列出 5 個鼓勵的 AI 用法', '列出 3 條紅線', '選定第一個試點流程'],
+      rule: ['完成部門資料分級（公開／內部／機密）', '指定一位部門 AI 負責人', '列出 5 個鼓勵的 AI 用法', '列出 3 條紅線', '寫好新用法的申請流程'],
+      board: ['準備一個具體的 AI 機會案例', '列出兩個最可能發生的風險', '說明現有的護欄', '準備試點節省時間的數字', '提出下一階段預算'],
+      roll: ['選定第一個試點流程', '找 3–5 位種子同仁', '訂出成效指標（時間、錯誤率）', '安排 30 天後的檢討會', '指定一位部門 AI 負責人'],
+      risk: ['寫好出錯的通報窗口', '訂出止血步驟', '確認對外文件由人最後確認', '每季檢討一次紅線', '完成部門資料分級（公開／內部／機密）']
+    };
+    const hit = (tags) => s.bf === 'all' || tags.indexOf(s.bf) >= 0;
+    const list = CHECK[s.bf];
+    const done = list.filter((t) => s.chk.indexOf(t) >= 0).length;
+    const c0 = CARDS[0];
+    return {
+      stats: [{ v: '6', l: '張作者觀點卡' }, { v: '4', l: '組章節問答（示意）' }, { v: '5', l: '份決策清單' }, { v: '4', l: '種適用情境標籤' }],
+      filters: F.map(([k, label]) => ({ label, pick: () => this.setState({ bf: k, qa: -1 }), bg: s.bf === k ? '#1f5f8b' : '#ffffff', fg: s.bf === k ? '#ffffff' : '#1b2430', bd: s.bf === k ? '#1f5f8b' : '#b8c3cf' })),
+      cards: CARDS.filter((c) => hit(c.tags)).map((c) => ({ ch: c.ch, view: c.view, why: c.why, tags: c.tags.map(name) })),
+      qa: QA.filter((x) => hit(x.tags)).map((x, i) => ({ q: x.q, a: x.a, ch: x.ch, open: s.qa === i, mark: s.qa === i ? '−' : '+', toggle: () => this.setState({ qa: s.qa === i ? -1 : i }) })),
+      listTitle: s.bf === 'all' ? '導入 AI 前，部門主管要確認的 5 件事' : '「' + name(s.bf) + '」要確認的 5 件事',
+      checks: list.map((t) => { const on = s.chk.indexOf(t) >= 0; return { t, mark: on ? '✓' : '', bg: on ? '#0b5d63' : '#ffffff', toggle: () => this.setState({ chk: on ? s.chk.filter((x) => x !== t) : s.chk.concat([t]) }) }; }),
+      progress: '已完成 ' + done + ' / ' + list.length,
+      fields: [{ k: '標題', v: '可信任的 AI：主管的第一本治理手冊（示意）' }, { k: '作者', v: '林書衡（虛構）' }, { k: '觀點', v: c0.view }, { k: '適用情境', v: c0.tags.map(name).join('、') }, { k: '章節', v: c0.ch + '〈資料分三級〉' }, { k: '讀者對象', v: '部門主管、高階主管' }, { k: '版權', v: '天下文化授權，限課程內使用（示意）' }],
+      json: JSON.stringify({ title: '可信任的 AI：主管的第一本治理手冊（示意）', author: '林書衡（虛構）', viewpoint: c0.view, scenarios: c0.tags.map(name), chapter: '第 1 章', audience: ['部門主管', '高階主管'], license: '課程內使用' }, null, 2)
+    };
+  }
+  renderVals() {
+    const s = this.state;
+    const t = TOPICS[s.topic];
+    const chat = (s.chat || this.firstMsg(t)).concat(s.busy ? [{ me: false, text: 'AI 教練思考中…', src: '', wait: true }] : []).map((m, i) => ({
+      text: m.text, src: m.src, hasSrc: !!m.src,
+      canPlay: s.spk && !m.me && !m.wait, playLabel: s.playing === i ? '停止朗讀' : '朗讀這段',
+      play: () => (s.playing === i ? this.stopSpeak() : this.speak(m.text, i)),
+      who: m.me ? '我' : 'AI 教練',
+      align: m.me ? 'flex-end' : 'flex-start',
+      bg: m.me ? '#1f5f8b' : '#eef2f5', fg: m.me ? '#ffffff' : '#1b2430'
+    }));
+    const left = t.script.slice(s.used);
+    const tabs = [['home', '我的學習'], ['coach', 'AI 教練'], ['book', '書的知識庫'], ['dash', '企業分析報告']].map(([k, label]) => ({
+      label, pick: () => this.setState({ tab: k }),
+      bg: s.tab === k ? '#ffffff' : 'transparent', fg: s.tab === k ? '#13324a' : '#ffffff'
+    }));
+    const topics = ORDER.map((k) => ({
+      label: TOPICS[k].label, pick: () => this.pickTopic(k),
+      bg: s.topic === k ? '#1f5f8b' : '#ffffff', fg: s.topic === k ? '#ffffff' : '#1b2430', bd: s.topic === k ? '#1f5f8b' : '#b8c3cf'
+    }));
+    const items = t.items.map((it) => ({ ...it, tagBg: KIND[it.kind][0], tagFg: KIND[it.kind][1] }));
+    const themes = [['AI 治理與風險', 48, '#1f5f8b'], ['帶團隊 AI 轉型', 36, '#1f5f8b'], ['跨部門溝通', 22, '#6d8ba3'], ['數據決策', 17, '#6d8ba3'], ['接班與人才', 9, '#9fb6c8']]
+      .map(([n, v, c]) => ({ n, v, c, w: Math.round(v / 48 * 100) + '%' }));
+    const depts = [['營運', 94], ['研發', 88], ['業務', 71], ['財務', 80], ['人資', 100]].map(([n, v]) => ({ n, w: v + '%' }));
+    const maturity = [['AI 認識', 2.6, 3.5], ['治理與風險', 2.1, 3.2], ['流程導入', 2.3, 2.8], ['團隊帶領', 2.8, 3.3]]
+      .map(([n, a, b]) => ({ n, a: a.toFixed(1), b: b.toFixed(1), wa: (a / 5 * 100) + '%', wb: (b / 5 * 100) + '%' }));
+    const tag = (k) => ({ k, tagBg: KIND[k][0], tagFg: KIND[k][1] });
+    const recs = [
+      { ...tag('學院講堂'), t: '加開「AI 治理工作坊」企業包班', d: '18 位主管中有 11 位問過治理問題，適合一起上半日課。' },
+      { ...tag('天下文化書'), t: '主管共讀《可信任的 AI》', d: '搭配每月一次讀書會，由 AI 教練產生討論題。' },
+      { ...tag('HBR 案例'), t: '營運與研發聯合案例討論', d: '兩個部門的提問重疊度最高，可用同一個案例對齊共識。' }
+    ];
+    return {
+      tabs, topics, b: { ...t, items }, q: s.q, chat,
+      isHome: s.tab === 'home', isCoach: s.tab === 'coach', isDash: s.tab === 'dash', isBook: s.tab === 'book', bk: this.bookVals(),
+      onQ: (e) => this.setState({ q: e.target.value }),
+      ask: (e) => {
+        e.preventDefault();
+        const q = s.q;
+        const k = /團隊|轉型|取代|導入/.test(q) ? 'lead' : /溝通|部門|說服|衝突/.test(q) ? 'comm' : 'gov';
+        this.pickTopic(k);
+      },
+      toCoach: () => this.setState({ tab: 'coach' }),
+      add: () => this.setState({ added: true }),
+      addLabel: s.added ? '已加入本月學習計畫' : '加入本月學習計畫',
+      replies: left.map((r, i) => ({
+        ask: r.ask,
+        pick: () => {
+          if (s.busy) return;
+          if (s.ai) { this.setState({ used: s.used + 1 }); this.ask(r.ask); return; }
+          const base = s.chat || this.firstMsg(t);
+          const chat = base.concat([{ me: true, text: r.ask, src: '' }, { me: false, text: r.reply, src: r.src }]);
+          this.setState({ chat, used: s.used + 1 });
+          if (s.voice && s.spk) this.speak(r.reply, chat.length - 1);
+        }
+      })),
+      replyHint: s.ai ? '可以直接打字或用麥克風說話，也可以點下面的常見問題。回答依示意教材產生。' : (left.length ? '點選一個常見問題，或打字提問（此環境未連 AI，以示意回答呈現）。' : '這一輪示意對話結束，可以打字繼續問。'),
+      resetChat: () => { this.stopSpeak(); this.setState({ chat: null, used: 0, busy: false }); },
+      draft: s.draft,
+      inputPh: s.mic ? '打字或按「說話」提問' : '輸入你想問教練的問題',
+      onDraft: (e) => { this.base = e.target.value; this.setState({ draft: e.target.value }); },
+      send: (e) => { e.preventDefault(); const v = (s.draft || '').trim(); if (!v || s.busy) return; if (this.dict && s.listening) this.dict.stop(); this.ask(v); },
+      sendLabel: s.busy ? '回答中…' : '送出',
+      hasMic: s.mic,
+      mic: () => { if (!this.dict) return; if (s.listening) { this.dict.stop(); return; } this.base = s.draft ? s.draft + ' ' : ''; this.dict.start().catch(() => this.setState({ listening: false })); },
+      micLabel: s.listening ? '停止' : '說話',
+      micBg: s.listening ? '#b4372f' : '#ffffff', micFg: s.listening ? '#ffffff' : '#13324a',
+      canSpeak: s.spk,
+      toggleVoice: () => { if (s.voice) this.stopSpeak(); this.setState({ voice: !s.voice }); },
+      voiceLabel: s.voice ? '語音回覆：開' : '語音回覆：關',
+      modes: [{ n: '問答', d: '問管理問題，教練引用講堂、書、案例回答並附出處。' }, { n: '演練', d: '教練扮演董事、部屬或客戶，陪你練困難對話。' }, { n: '回顧', d: '每週整理你的學習重點，提醒下一步。' }],
+      kpis: [{ l: '參與主管', v: '18 位', d: '5 個部門' }, { l: '本週參與率', v: '83%', d: '比第 1 週 +21 個百分點' }, { l: '完成學習包', v: '41 份', d: '平均每人 2.3 份' }, { l: 'AI 教練對話', v: '126 次', d: '演練模式佔 38%' }],
+      themes, depts, maturity, recs,
+      book: () => this.setState({ booked: true }),
+      bookLabel: s.booked ? '已通知專屬顧問，將於 2 個工作天內聯繫' : '和專屬顧問討論下一步'
+    };
+  }
+}
+
+comp=new Component({});
+draw();
+}
+</script>
+</body>
+</html>
