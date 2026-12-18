@@ -393,7 +393,14 @@ button:focus-visible,input:focus-visible{outline:2px solid #1f5f8b;outline-offse
                 <div style="display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 10px; padding: 6px 0; border-top: 1px dashed #d9dfe6; font-size: 14px"><b>{{fd.k}}</b><span>{{fd.v}}</span></div>
               </sc-for>
             </div>
-            <div style="background: #13324a; color: #e3eef6; border-radius: 10px; padding: 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; white-space: pre-wrap; overflow-wrap: anywhere">{{bk.json}}</div>
+            <div style="background: #f3f5f7; border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+              <div style="font-size: 13px; font-weight: 700; color: #5d6876">查詢示範：企業的 AI 助理怎麼用這些欄位</div>
+              <div style="align-self: flex-end; max-width: 92%; background: #1f5f8b; color: #ffffff; border-radius: 12px; padding: 8px 12px; font-size: 14px">曜辰科技的 AI 助理問：「下週要向董事會報告 AI 導入，該講什麼？」</div>
+              <div style="font-size: 13px; color: #5d6876">比對「適用情境＝向董事會報告」、「讀者對象＝高階主管」，找到 2 張觀點卡：</div>
+              <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 10px; padding: 10px 12px; font-size: 14px"><b>對董事會只講三件事：機會、風險、我們的護欄。</b><div style="font-size: 12px; color: #7a3410; margin-top: 2px">第 4 章 · 《可信任的 AI》（示意）</div></div>
+              <div style="background: #ffffff; border: 1px solid #d9dfe6; border-radius: 10px; padding: 10px 12px; font-size: 14px"><b>第一個試點要選「重複多、錯了影響小」的流程。</b><div style="font-size: 12px; color: #7a3410; margin-top: 2px">第 6 章 · 《可信任的 AI》（示意）</div></div>
+              <div style="font-size: 13px; color: #0b4a4f">AI 助理據此回答並標出處；只引用授權範圍內的內容；未來可依查詢次數計入企業方案（構想）。</div>
+            </div>
           </div>
         </div>
       </div>
@@ -499,6 +506,8 @@ function render(n,sc,out){
   const kids=[];n.childNodes.forEach(c=>render(c,sc,kids));kids.forEach(k=>el.appendChild(k));out.push(el);
 }
 function draw(){const ae=document.activeElement,id=ae&&ae.id,pos=ae&&ae.selectionStart;const sc=comp.renderVals();const out=[];tpl.childNodes.forEach(c=>render(c,sc,out));app.textContent='';out.forEach(o=>app.appendChild(o));if(id){const e=document.getElementById(id);if(e){e.focus();if(pos!=null&&e.setSelectionRange)e.setSelectionRange(pos,pos)}}}
+
+
 
 
 
